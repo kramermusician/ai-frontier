@@ -543,5 +543,40 @@
    "steps": "Paste one of your rubrics into a chatbot and ask it to write the response that would score highest while learning as little as possible. Read what comes back and mark every place it earns points without showing the skill you care about. Rewrite one rubric line so that shortcut no longer pays.",
    "title": "Ask an AI to game your own rubric"
   }
+ },
+ "2026-11-29": {
+  "items": [
+   {
+    "explainer": "Frontier text models released in late 2026 got much better at visual design, so you can ask one to draw a poster or diagram by writing code such as SVG, HTML or a Blender script. Because the picture is code, you or the model can change one element later, fix a typo, or swap a number. Bitmap image models still win at photorealism but produce flat pictures you cannot grab and adjust.",
+    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "source": "Simon Willison",
+    "title": "Code-driven AI illustrations beat dedicated image models for most practical work",
+    "why": "Class diagrams, worksheet art and slide graphics made as code can be corrected and reused instead of regenerated from scratch."
+   },
+   {
+    "explainer": "OpenAI signed agreements with four outside groups (Apollo Research, METR, Transluce and Goodfire) to examine its models during training and internal use, with access to checkpoints, code and monitoring data depending on the job. Apollo, for example, sends a team of six for four months to test whether models could secretly work against their developers. The engagements are scoped in advance and short.",
+    "link": "https://openai.com/index/our-first-phase-of-embedded-assessments/",
+    "source": "OpenAI",
+    "title": "OpenAI's first phase of embedded safety assessments",
+    "why": "When a school asks how to judge an AI vendor's safety claims, independent evaluation and its limits are the right questions to teach."
+   },
+   {
+    "explainer": "In September OpenAI's chief executive pledged evaluators with employee-level access. Critics, including researchers at the evaluating groups, point out that the deal has no Slack access, interviews only with approved staff, limits on what can be published, and a right for OpenAI to redact. Apollo itself says the pilot does not yet meet its bar for full embedded evaluation.",
+    "link": "https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators",
+    "source": "Zvi Mowshowitz",
+    "title": "Critics say the evaluators' access falls short of what was promised",
+    "why": "The gap between a pledge and a contract is a clean case study for teaching students to read AI announcements critically."
+   }
+  ],
+  "policy": {
+   "blurb": "Cambridge refused Turnitin's new licence, which could have allowed student work to be used to develop AI tools, and UCL, Imperial and Southampton have issued statements or plan exits. Turnitin denies training generative models on student papers.",
+   "link": "https://www.ucl.ac.uk/news/2026/nov/update-how-turnitin-used-ucl",
+   "title": "UK universities rethink Turnitin over AI training terms"
+  },
+  "tryThisWeek": {
+   "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "steps": "Ask a frontier model to make a diagram you need this week as a single SVG file, such as a chord progression map or a timeline. Open it in a browser, then ask for two specific changes (a label, a colour) and see if it edits rather than redraws. Keep the SVG so next term's version is a small edit.",
+   "title": "Draw one class diagram as code, then edit it"
+  }
  }
 }

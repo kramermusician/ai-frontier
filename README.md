@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Sunday, November 29, 2026
+
+- [Code-driven AI illustrations beat dedicated image models for most practical work](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)
+- [OpenAI's first phase of embedded safety assessments](https://openai.com/index/our-first-phase-of-embedded-assessments/)
+- [Critics say the evaluators' access falls short of what was promised](https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators)
+
 ## Saturday, November 28, 2026
 
 - [GPT-6.2 Astra's brain gets smart but its head gets dumb](https://thezvi.substack.com/p/astra-62s-brain-gets-smart-but-its)
