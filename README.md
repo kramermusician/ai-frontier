@@ -4,6 +4,11 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Monday, November 30, 2026
+
+- [When an AI helper makes people worse: correlation neglect and trust](https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130)
+- ["Coding is solved, now what do we do?"](https://simonwillison.net/2026/Nov/29/lennys-podcast/)
+
 ## Sunday, November 29, 2026
 
 - [Code-driven AI illustrations beat dedicated image models for most practical work](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)

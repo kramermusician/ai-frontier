@@ -578,5 +578,33 @@
    "steps": "Ask a frontier model to make a diagram you need this week as a single SVG file, such as a chord progression map or a timeline. Open it in a browser, then ask for two specific changes (a label, a colour) and see if it edits rather than redraws. Keep the SVG so next term's version is a small edit.",
    "title": "Draw one class diagram as code, then edit it"
   }
+ },
+ "2026-11-30": {
+  "items": [
+   {
+    "explainer": "MIT researchers built a model of a person deciding with an AI's advice, governed by two things: how much the person trusts the AI, and whether they notice that the AI's evidence overlaps with what they already know. Counting that shared evidence twice, called correlation neglect, can make a person less accurate as the AI gets stronger. On 643 crowd workers answering math, physics and moral questions, AI help raised accuracy by 21 points, yet people gave the AI only about a quarter of the weight a fully rational decision-maker would.",
+    "link": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+    "source": "MIT News / arXiv",
+    "title": "When an AI helper makes people worse: correlation neglect and trust",
+    "why": "It gives teachers and AI consultants a testable reason why 'just add AI' sometimes helps, sometimes hurts, and how to design the hand-off."
+   },
+   {
+    "explainer": "On Lenny's Podcast, Simon Willison reviewed a year of widespread coding agents. His view: knowing what is possible, what is worth building, and how to make it fast and secure are still engineering skills; the only skill fading is typing the code. He also checked an earlier prediction that half of engineers would write 95 percent of their code with AI and said, among the engineers he can observe, we are there.",
+    "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+    "source": "Simon Willison",
+    "title": "\"Coding is solved, now what do we do?\"",
+    "why": "If typing code is the part going away, coding and music-tech courses need to teach judgment, review and specification instead."
+   }
+  ],
+  "policy": {
+   "blurb": "CU's new policy, APS 6012, Responsible Use of Artificial Intelligence, applies university-wide and sets practical expectations for employees who use AI tools in their work.",
+   "link": "https://www.cu.edu/print/blog/uis-news/new-cu-policy-establishes-framework-responsible-ai-use",
+   "title": "University of Colorado sets a system-wide AI use policy"
+  },
+  "tryThisWeek": {
+   "link": "https://arxiv.org/abs/2611.05870",
+   "steps": "Give a class ten multiple choice questions. Students answer alone with a 1 to 5 confidence rating, then see an AI's answer and give a final answer. Tally how often they switched, and whether switching helped; it shows them, with their own data, when to trust the tool.",
+   "title": "Answer first, then ask the AI"
+  }
  }
 }
