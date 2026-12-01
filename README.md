@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Tuesday, December 1, 2026
+
+- [State of open source AI, Fall 2026: a few months behind, about a tenth of the price](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026)
+- [OpenAI proposes pretraining loss as a shared yardstick for model intelligence](https://thezvi.substack.com/p/openai-shares-perplexity-as-measure)
+- [Olmicro: five small open base models that mix recurrent and attention layers](https://huggingface.co/blog/allenai/olmicro)
+
 ## Monday, November 30, 2026
 
 - [When an AI helper makes people worse: correlation neglect and trust](https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130)

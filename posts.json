@@ -606,5 +606,40 @@
    "steps": "Give a class ten multiple choice questions. Students answer alone with a 1 to 5 confidence rating, then see an AI's answer and give a final answer. Tally how often they switched, and whether switching helped; it shows them, with their own data, when to trust the tool.",
    "title": "Answer first, then ask the AI"
   }
+ },
+ "2026-12-01": {
+  "items": [
+   {
+    "explainer": "Hugging Face's twice-yearly report says leading open-weight models now reach scores comparable to closed models roughly two to five months later, depending on the benchmark, and are near parity on coding tasks. The gap is still wide in science: on Terminal-Bench-Science, the best open-weight model scored 13 percent against 63 for the top closed model. Clients tagged as AI agents now create about one in seven new repositories on the site. Hugging Face hosts open models, so read it as a well-sourced report from an interested party.",
+    "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "source": "Hugging Face",
+    "title": "State of open source AI, Fall 2026: a few months behind, about a tenth of the price",
+    "why": "For a school or a client on a budget, the question is shifting from whether open models are good enough to which tasks they are good enough for."
+   },
+   {
+    "explainer": "OpenAI's chief scientist proposed that labs publish base model log-perplexity: how badly a model, before any fine-tuning, predicts text it has never seen. Lower is better, and OpenAI published its own numbers and suggested labs agree on limits they will not cross until safety monitoring improves. The critique here: it measures pretraining only, so it misses reasoning and post-training, it is hard to compare across labs with different tokenizers, and it can be gamed.",
+    "link": "https://thezvi.substack.com/p/openai-shares-perplexity-as-measure",
+    "source": "Zvi Mowshowitz, Don't Worry About the Vase",
+    "title": "OpenAI proposes pretraining loss as a shared yardstick for model intelligence",
+    "why": "It is a clear classroom case of a single number standing in for intelligence, with the measurement problems out in the open."
+   },
+   {
+    "explainer": "Olmicro is a family of five base language models from 275 million to 2.7 billion parameters. Four of every five layers are recurrent layers that keep a fixed-size memory, and only the fifth is an attention layer whose memory grows with the text, so the lab estimates the largest model needs 1.55 GiB to hold a 65,536-token context where an all-attention version would need 7.50. The benchmarks are the lab's own, and it says some rivals do better on long documents; these are research models, not chat assistants.",
+    "link": "https://huggingface.co/blog/allenai/olmicro",
+    "source": "Allen Institute for AI, on Hugging Face",
+    "title": "Olmicro: five small open base models that mix recurrent and attention layers",
+    "why": "Small models that read long documents on a laptop are what make private, offline AI practical for schools."
+   }
+  ],
+  "policy": {
+   "blurb": "Regents postponed \"AI Engaged,\" a four-page set of principles for AI use across the system, until their February meeting. Hundreds of faculty objected, mainly because an AI chatbot's role in the first draft was disclosed late.",
+   "link": "https://www.adn.com/alaska-news/education/2026/11/11/ua-faculty-clash-over-postponed-artificial-intelligence-guidelines/",
+   "title": "University of Alaska regents delay a vote on a system AI statement partly drafted by AI"
+  },
+  "tryThisWeek": {
+   "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "steps": "IBM's new Granite Docling V2 models read a page image and return the whole page as structured text, with tables and reading order kept. Open the free playground linked from the post, upload one scanned handout or photographed worksheet, and export it as Markdown. Check a table and a heading against the original, and you will know in ten minutes whether it can rescue your old paper materials.",
+   "title": "Turn one scanned handout into clean text with a small open model"
+  }
  }
 }
