@@ -641,5 +641,40 @@
    "steps": "IBM's new Granite Docling V2 models read a page image and return the whole page as structured text, with tables and reading order kept. Open the free playground linked from the post, upload one scanned handout or photographed worksheet, and export it as Markdown. Check a table and a heading against the original, and you will know in ten minutes whether it can rescue your old paper materials.",
    "title": "Turn one scanned handout into clean text with a small open model"
   }
+ },
+ "2026-12-03": {
+  "items": [
+   {
+    "explainer": "EVA-Bench tests voice agents, AI systems you talk to on the phone, on 213 realistic customer-service calls; the new release runs every call in nine languages. It catches errors English tests never see, such as hearing the letter Q as the digit 9 (both are kyu in Japanese) or using verb forms of the wrong gender. Accuracy fell 35 points below English on average in Japanese and 26 in Korean, while German stayed within 6.",
+    "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "source": "ServiceNow AI on Hugging Face",
+    "title": "EVA-Bench goes multilingual: voice agents that ace English stumble in Japanese and Korean",
+    "why": "It is hard evidence that English benchmark scores say little about how an AI tool will treat a multilingual class."
+   },
+   {
+    "explainer": "MolmoWeb 2 is a family of open models (4B to 27B parameters) that browse the web by looking at screenshots and clicking, typing and scrolling like a person. After imitation training, Ai2 used reinforcement learning: the agent tried tasks on real websites and a judge model told it whether it succeeded. The 27B model fully completed 46.0 percent of complex browsing tasks on the Odysseys benchmark, and Ai2 released weights, data and training code.",
+    "link": "https://huggingface.co/blog/allenai/molmoweb2",
+    "source": "Ai2 on Hugging Face",
+    "title": "MolmoWeb 2: open web agents that learn by practicing on live sites",
+    "why": "Open, inspectable browsing agents are what a school or consulting client can actually audit before letting one loose on their systems."
+   },
+   {
+    "explainer": "OpenAI's economists tracked business accounts from April 20 to November 22. Weekly requests to its large reasoning models per active user grew 3.5 times, while all requests grew 1.4 times, and engineering and IT used the big models most. This is the vendor's own data about its own product, so read it as a signal, not a census.",
+    "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "source": "OpenAI News",
+    "title": "Business users are leaning on the biggest reasoning models",
+    "why": "Clients will ask whether they need the expensive model; this is the first usage data, with a conflict of interest attached, that speaks to it."
+   }
+  ],
+  "policy": {
+   "blurb": "A State University of New York system policy requires every campus to publish or update its AI policies by the end of this month, with at most a two-month extension for good cause.",
+   "link": "https://www.suny.edu/sunypp/documents.cfm?doc_id=933",
+   "title": "SUNY campuses must publish AI policies by December 31"
+  },
+  "tryThisWeek": {
+   "link": "https://danmeyer.substack.com/p/googles-ai-overview-is-killing-math",
+   "steps": "Take ten practice questions you assign online, select all the text on each page, and paste it into a Google search bar without reading it. Count how many the AI Overview answers correctly, then note which formats survived. Twenty minutes tells you which homework is practice and which is now a formality.",
+   "title": "Run the copy-paste test on your own practice items"
+  }
  }
 }

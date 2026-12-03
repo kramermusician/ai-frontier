@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Thursday, December 3, 2026
+
+- [EVA-Bench goes multilingual: voice agents that ace English stumble in Japanese and Korean](https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual)
+- [MolmoWeb 2: open web agents that learn by practicing on live sites](https://huggingface.co/blog/allenai/molmoweb2)
+- [Business users are leaning on the biggest reasoning models](https://openai.com/index/the-demand-for-frontier-intelligence)
+
 ## Tuesday, December 1, 2026
 
 - [State of open source AI, Fall 2026: a few months behind, about a tenth of the price](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026)
