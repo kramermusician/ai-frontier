@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Friday, December 4, 2026
+
+- [Qwen 4: a 56-billion-parameter open model that uses under 4 billion per word](https://huggingface.co/blog/qwen4)
+- [Molmo 3: an open vision model that points, measures depth and works in 3D](https://huggingface.co/blog/allenai/molmo3)
+- [Teachers still spend as long fixing AI lesson output as they did three years ago](https://www.edsurge.com/news/why-a-teacher-in-the-loop-isnt-optional-in-the-classroom)
+
 ## Thursday, December 3, 2026
 
 - [EVA-Bench goes multilingual: voice agents that ace English stumble in Japanese and Korean](https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual)

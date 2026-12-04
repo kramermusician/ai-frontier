@@ -676,5 +676,40 @@
    "steps": "Take ten practice questions you assign online, select all the text on each page, and paste it into a Google search bar without reading it. Count how many the AI Overview answers correctly, then note which formats survived. Twenty minutes tells you which homework is practice and which is now a formality.",
    "title": "Run the copy-paste test on your own practice items"
   }
+ },
+ "2026-12-04": {
+  "items": [
+   {
+    "explainer": "Qwen4-35B-A3B is an open-weight model from Alibaba's Qwen team that reads text, images and video and holds up to a million tokens of context. It is a mixture of experts: of about 56 billion stored parameters, roughly 3.8 billion do the work for any one token, which is why it can run on a well-equipped desktop. It ships under the Apache-2.0 license with ready-made versions for llama.cpp, MLX and vLLM.",
+    "link": "https://huggingface.co/blog/qwen4",
+    "source": "Hugging Face",
+    "title": "Qwen 4: a 56-billion-parameter open model that uses under 4 billion per word",
+    "why": "A strong vision-and-text model that runs offline is the backbone of any AI classroom tool that must keep student work on the school's own machine."
+   },
+   {
+    "explainer": "Molmo 3 is a family of open vision-language models (4B and 8B) that answers by pointing at places in a photo, outlining objects, or estimating how far away and which way a surface faces. Instead of writing coordinates as text, it uses special tokens tied to image locations, which Ai2 found more accurate. Weights, training data and code are all released.",
+    "link": "https://huggingface.co/blog/allenai/molmo3",
+    "source": "Ai2 on Hugging Face",
+    "title": "Molmo 3: an open vision model that points, measures depth and works in 3D",
+    "why": "Pointing at the exact key, fret or word in a photo is a more checkable answer than a paragraph, which matters when students learn from it."
+   },
+   {
+    "explainer": "A study led by Candace Walkington at Southern Methodist University followed seven middle school math teachers, teaching 521 students, who used ChatGPT to personalize word problems. A problem about video games in general missed; one built around a single game title landed, and teachers kept stepping in to fix what came back. Walkington says the effort to adapt the output has not shrunk over three years, even with training.",
+    "link": "https://www.edsurge.com/news/why-a-teacher-in-the-loop-isnt-optional-in-the-classroom",
+    "source": "EdSurge",
+    "title": "Teachers still spend as long fixing AI lesson output as they did three years ago",
+    "why": "It is a clear, citable case that personalization by AI costs teacher time rather than saving it, a point clients rarely budget for."
+   }
+  ],
+  "policy": {
+   "blurb": "A new American Association of University Professors report, based on a survey of more than 200 faculty, finds many use AI reluctantly to replace lost TAs and graders, and urges faculty to question campus AI contracts.",
+   "link": "https://www.insidehighered.com/news/faculty/teaching/2026/12/03/unmanageable-workloads-push-faculty-toward-ai-use",
+   "title": "AAUP report: faculty use AI to cover for vanished support staff"
+  },
+  "tryThisWeek": {
+   "link": "https://playground.allenai.org/?model=molmo3-8b",
+   "steps": "Open the free Molmo 3 playground and upload one photo from your teaching, such as a keyboard, a guitar neck or a page of a chart. Ask it to point to one specific thing (middle C, the third fret on the G string, the bridge) and check whether the dot lands in the right place. Ten photos in twenty minutes tells you whether pointing is reliable enough to build a practice check around.",
+   "title": "Make a vision model point instead of describe"
+  }
  }
 }
