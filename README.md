@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Saturday, December 5, 2026
+
+- [Anthropic publishes its pretraining loss curve, Claude 1 to unreleased models](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)
+- [Two-thirds of educators have now had AI training, but it still skips the hard parts](https://www.edweek.org/leadership/teachers-pinpoint-whats-missing-in-professional-development-about-ai/2026/11)
+- [Lawrence Lessig: against AI-shaming](https://simonwillison.net/2026/Dec/5/lawrence-lessig/)
+
 ## Friday, December 4, 2026
 
 - [Qwen 4: a 56-billion-parameter open model that uses under 4 billion per word](https://huggingface.co/blog/qwen4)

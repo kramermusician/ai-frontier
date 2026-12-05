@@ -711,5 +711,40 @@
    "steps": "Open the free Molmo 3 playground and upload one photo from your teaching, such as a keyboard, a guitar neck or a page of a chart. Ask it to point to one specific thing (middle C, the third fret on the G string, the bridge) and check whether the dot lands in the right place. Ten photos in twenty minutes tells you whether pointing is reliable enough to build a practice check around.",
    "title": "Make a vision model point instead of describe"
   }
+ },
+ "2026-12-05": {
+  "items": [
+   {
+    "explainer": "Pretraining loss measures how well a model predicts the next token of held-out text; lower means a stronger base model. Anthropic's chart shows three Sonnet versions with near-identical loss but capability scores of 130, 133 and 140, and OpenAI's o3 scoring well above GPT-4.5 despite worse loss. The gains came from post-training: reinforcement learning and tuning after the base model was built.",
+    "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "source": "Anthropic",
+    "title": "Anthropic publishes its pretraining loss curve, Claude 1 to unreleased models",
+    "why": "When a client asks which model is smarter, the honest answer is that training size and loss explain less than ever, so test on their own tasks."
+   },
+   {
+    "explainer": "A nationally representative survey of 852 educators found about two-thirds had at least one AI professional development session, up from 56% last year. Teachers say sessions rarely include hands-on practice and leave their most-asked question, students using AI to cheat, unanswered.",
+    "link": "https://www.edweek.org/leadership/teachers-pinpoint-whats-missing-in-professional-development-about-ai/2026/11",
+    "source": "Education Week",
+    "title": "Two-thirds of educators have now had AI training, but it still skips the hard parts",
+    "why": "That gap, hands-on practice plus a real answer on cheating, is exactly what a paid AI workshop for teachers should sell."
+   },
+   {
+    "explainer": "The legal scholar points out that powerful people routinely have staff write and prepare their speeches, and nobody shames them. If ordinary people are shamed for using AI, he argues, the standard is inconsistent.",
+    "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+    "source": "Simon Willison",
+    "title": "Lawrence Lessig: against AI-shaming",
+    "why": "It is a ready-made discussion prompt for any class or faculty workshop arguing about what counts as your own work."
+   }
+  ],
+  "policy": {
+   "blurb": "A study of 90 early-career science faculty found 64% reported institution-wide AI initiatives but only 8% saw them in their own department, and personal beliefs drove classroom choices more than policy did.",
+   "link": "https://now.tufts.edu/2026/12/01/how-higher-ed-faculty-view-ai",
+   "title": "Faculty follow their own views on AI more than campus policy"
+  },
+  "tryThisWeek": {
+   "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "steps": "Write ten questions from your own course that are not online anywhere, with your answer key. Run them through two AI models and score them yourself. Models that ace public tests often slip on questions they have never seen, so your own ten tell you more than any leaderboard.",
+   "title": "Build a ten-question private test"
+  }
  }
 }
