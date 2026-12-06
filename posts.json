@@ -746,5 +746,40 @@
    "steps": "Write ten questions from your own course that are not online anywhere, with your answer key. Run them through two AI models and score them yourself. Models that ace public tests often slip on questions they have never seen, so your own ten tell you more than any leaderboard.",
    "title": "Build a ten-question private test"
   }
+ },
+ "2026-12-06": {
+  "items": [
+   {
+    "explainer": "Public-key cryptography protects web traffic with math problems that are meant to be too hard to reverse. In a joint statement on December 5, the two labs say their researchers, testing unreleased models, separately found weaknesses in some of that math. They say the newer post-quantum standards from NIST are not affected, there is no immediate threat to the public, and they are not publishing the methods.",
+    "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "source": "Anthropic and OpenAI",
+    "title": "Two AI labs say unreleased models found weaknesses in the internet's encryption math",
+    "why": "This is the first time AI research ability has forced a change to basic internet plumbing, and every school and client will be asked what it means for them."
+   },
+   {
+    "explainer": "P-256 is an elliptic curve, one of the most common tools for proving a website is who it says it is. Google says Chrome will show a full-page warning for sites whose certificates chain to a certificate authority using a P-256 key after March 15, 2027, and Mozilla says it is speeding up its own move. Neither company has confirmed which algorithm the undisclosed findings weaken.",
+    "link": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
+    "source": "The Register",
+    "title": "Chrome sets a March 15, 2027 deadline to stop trusting P-256 certificate authorities",
+    "why": "Anyone who runs a course site or a tool on a custom domain should check where its certificate comes from before spring."
+   },
+   {
+    "explainer": "A context window is the amount of text a model can hold at once. A Recursive Language Model treats a long prompt as an outside file: the model writes code to inspect it, split it up, and call itself on the pieces. The authors report handling inputs up to two orders of magnitude beyond the window; two of five panelists on Latent Space's year-end show named it the 2026 paper most worth reading in full.",
+    "link": "https://arxiv.org/abs/2512.24601",
+    "source": "arXiv, via Latent Space",
+    "title": "Recursive Language Models: a way to read prompts far bigger than the context window",
+    "why": "It explains how an assistant can work across a whole semester of files without pasting them all in, which is a useful picture for teachers building course assistants."
+   }
+  ],
+  "policy": {
+   "blurb": "The American Association of University Professors published The State of AI in Higher Education, based on a qualitative survey of more than 200 faculty. Respondents describe using AI to cover for lost teaching assistants and graders, and the committee chair urges faculty to question their institutions' AI vendor contracts.",
+   "link": "https://www.insidehighered.com/news/faculty/teaching/2026/12/03/unmanageable-workloads-push-faculty-toward-ai-use",
+   "title": "AAUP report: faculty call AI a tool of austerity"
+  },
+  "tryThisWeek": {
+   "link": "https://blog.cloudflare.com/project-quantum-leap/",
+   "steps": "Open your course site in Chrome, open DevTools, and click the Privacy and security panel to see the key exchange and certificate for the connection. If the key exchange reads X25519MLKEM768, the encryption is already post-quantum. Then note who issued the certificate and ask your host or IT office whether it is affected by Chrome's March 15 deadline.",
+   "title": "Check the lock on your own course site"
+  }
  }
 }

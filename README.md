@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Sunday, December 6, 2026
+
+- [Two AI labs say unreleased models found weaknesses in the internet's encryption math](https://www.anthropic.com/news/joint-statement-cryptography)
+- [Chrome sets a March 15, 2027 deadline to stop trusting P-256 certificate authorities](https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707)
+- [Recursive Language Models: a way to read prompts far bigger than the context window](https://arxiv.org/abs/2512.24601)
+
 ## Saturday, December 5, 2026
 
 - [Anthropic publishes its pretraining loss curve, Claude 1 to unreleased models](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)
