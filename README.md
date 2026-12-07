@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Monday, December 7, 2026
+
+- [Google, OpenAI and Anthropic pause AI cryptography research as the NSA weighs limits](https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823)
+- [LLM UI smells: a checklist for spotting AI-built interfaces](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)
+- [AI agents for teachers, part 2: a local agent setup](https://nickpotkalitsky.substack.com/p/ai-agents-for-teachers-part-2)
+
 ## Sunday, December 6, 2026
 
 - [Two AI labs say unreleased models found weaknesses in the internet's encryption math](https://www.anthropic.com/news/joint-statement-cryptography)

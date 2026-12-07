@@ -781,5 +781,40 @@
    "steps": "Open your course site in Chrome, open DevTools, and click the Privacy and security panel to see the key exchange and certificate for the connection. If the key exchange reads X25519MLKEM768, the encryption is already post-quantum. Then note who issued the certificate and ask your host or IT office whether it is affected by Chrome's March 15 deadline.",
    "title": "Check the lock on your own course site"
   }
+ },
+ "2026-12-07": {
+  "items": [
+   {
+    "explainer": "After two labs said unreleased models had found weaknesses in some internet encryption, Reuters reports the NSA is considering rules for AI companies doing that research, such as government security clearances for the people involved and a first look at major code-breaking findings. The three labs have already paused the work at the agency's request, and Google's has been stopped since November. Reuters could not say whether the ideas will become formal requirements.",
+    "link": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+    "source": "The Block, citing Reuters",
+    "title": "Google, OpenAI and Anthropic pause AI cryptography research as the NSA weighs limits",
+    "why": "It is the first case of a government reaching inside AI labs to control a research direction, a live example for any course or client conversation about who governs frontier models."
+   },
+   {
+    "explainer": "Models tend to produce the statistical average of web templates: tiny all-caps labels over every heading, purple gradients, cards nested in cards, emoji on every button, and copy that repeats the developer's instructions to the user. The gist explains why (training data averages, reviewers rewarding flashy output, prompt context leaking onto the page) and gives a fix for each. It is written to be pasted into a coding agent so the agent can audit an interface against it.",
+    "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "source": "Taylor Finley, via Simon Willison",
+    "title": "LLM UI smells: a checklist for spotting AI-built interfaces",
+    "why": "Teachers now build their own class tools with AI, and this is a fast way to make them read as designed rather than generated."
+   },
+   {
+    "explainer": "An agent is a model that can read and change files and run steps on its own, not just answer in a chat box. Potkalitsky walks teachers through running one on their own computer with Obsidian and Claude Code, split into three roles: a builder, a research assistant and a test dummy that tries the work as a student would. He stresses reading every file the agent changes and keeping student data off the machine.",
+    "link": "https://nickpotkalitsky.substack.com/p/ai-agents-for-teachers-part-2",
+    "source": "Nick Potkalitsky, Educating AI",
+    "title": "AI agents for teachers, part 2: a local agent setup",
+    "why": "It is a concrete, cautious on-ramp for faculty workshops on agentic AI, with the data boundary stated up front."
+   }
+  ],
+  "policy": {
+   "blurb": "The Ministry of Education announced on December 6 a program putting about 20 billion won (roughly $15 million) toward joint university subscriptions to paid generative AI tools from March 2027, with universities sharing the cost. In a November survey, 167 of 203 responding universities said they wanted to join.",
+   "link": "https://casrai.org/news/south-korea-free-paid-generative-ai-university-students-2026",
+   "title": "South Korea will pay for paid AI subscriptions for university students"
+  },
+  "tryThisWeek": {
+   "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "steps": "Pick one web tool or page you built with AI for class. Paste the smells gist and the page's HTML into your coding assistant and ask it to list each smell it finds with the line, then fix only the ones a student would actually notice. Compare before and after on a phone.",
+   "title": "Run a UI smell audit on one class tool"
+  }
  }
 }
