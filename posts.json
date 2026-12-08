@@ -816,5 +816,40 @@
    "steps": "Pick one web tool or page you built with AI for class. Paste the smells gist and the page's HTML into your coding assistant and ask it to list each smell it finds with the line, then fix only the ones a student would actually notice. Compare before and after on a phone.",
    "title": "Run a UI smell audit on one class tool"
   }
+ },
+ "2026-12-08": {
+  "items": [
+   {
+    "explainer": "Transcribe 2 is a speech-to-text model: audio goes in as a spectrogram, a conformer encoder reads it and a small decoder writes the words. The full model has 2 billion parameters and the Nano has 450 million; both cover 14 languages including French, Spanish, Korean, Chinese and Japanese, and now add word-level timestamps and automatic language detection. Weights are free under the Apache 2.0 license, so they can run on your own machine.",
+    "link": "https://cohere.com/blog/transcribe-2",
+    "source": "Cohere",
+    "title": "Cohere releases Transcribe 2 and a 450M-parameter Nano, both open-weight",
+    "why": "Accurate, free, local transcription in a learner's languages is the backbone of speaking feedback that never sends student audio to a vendor."
+   },
+   {
+    "explainer": "Researchers gave an agent built on a frontier model a blank Hugging Face account, about 500 GPU-hours a week and one goal: build open models people actually use. It produced 38 models that were downloaded more than 250,000 times and used in 200 GitHub repositories. Humans stayed in the loop only through tickets the agent filed.",
+    "link": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+    "source": "Import AI",
+    "title": "An AI agent ran a Hugging Face account for seven weeks and earned real adoption",
+    "why": "It is a concrete, measured example of agents doing open-ended research work, which is the question every consulting client asks about now."
+   },
+   {
+    "explainer": "Higgs-Multilingual gives a text-to-speech model a short clip of a speaker and asks it to say a new sentence in that voice, across 110 languages and more than 8,000 speakers. It scores both accuracy (word error rate) and how much the clone sounds like the person. Every model does worse on lower-resource languages, and the best-sounding clones are not always the most accurate.",
+    "link": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+    "source": "Import AI, citing BosonAI",
+    "title": "A new benchmark tests voice cloning in 110 languages",
+    "why": "Voice cloning is now good enough to need a classroom conversation about trust and phishing, and it still fails hardest on the languages many students speak at home."
+   }
+  ],
+  "policy": {
+   "blurb": "The State University of New York set a systemwide rule that every campus publish or update its AI policies by the end of this month, one of the largest coordinated policy pushes in US public higher ed.",
+   "link": "https://edtechmagazine.com/higher/article/2026/06/suny-ai-policy-higher-ed-it-governance-perfcon",
+   "title": "SUNY campuses face a December 2026 deadline for published AI policies"
+  },
+  "tryThisWeek": {
+   "link": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0",
+   "steps": "Open the free Transcribe 2 demo on Hugging Face and upload a one-minute clip of yourself reading a paragraph in English, then in French or Korean. Try both verbatim and clean modes and note which words it gets wrong; those misses are the pronunciation targets a learner would see.",
+   "title": "Run one of your own recordings through Transcribe 2"
+  }
  }
 }

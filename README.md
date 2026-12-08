@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Tuesday, December 8, 2026
+
+- [Cohere releases Transcribe 2 and a 450M-parameter Nano, both open-weight](https://cohere.com/blog/transcribe-2)
+- [An AI agent ran a Hugging Face account for seven weeks and earned real adoption](https://importai.substack.com/p/import-ai-484-semi-autonomous-ai)
+- [A new benchmark tests voice cloning in 110 languages](https://importai.substack.com/p/import-ai-484-semi-autonomous-ai)
+
 ## Monday, December 7, 2026
 
 - [Google, OpenAI and Anthropic pause AI cryptography research as the NSA weighs limits](https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823)
