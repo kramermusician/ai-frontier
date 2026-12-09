@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Wednesday, December 9, 2026
+
+- [Satellites can now see an AI data center's air pollution](https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208)
+- [Earshot runs speech-to-text inside a phone browser, nothing uploaded](https://simonwillison.net/2026/Dec/8/earshot/)
+- [Network of Theseus swaps a big model's parts for cheaper ones, one layer at a time](https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209)
+
 ## Tuesday, December 8, 2026
 
 - [Cohere releases Transcribe 2 and a 450M-parameter Nano, both open-weight](https://cohere.com/blog/transcribe-2)

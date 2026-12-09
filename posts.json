@@ -851,5 +851,40 @@
    "steps": "Open the free Transcribe 2 demo on Hugging Face and upload a one-minute clip of yourself reading a paragraph in English, then in French or Korean. Try both verbatim and clean modes and note which words it gets wrong; those misses are the pronunciation targets a learner would see.",
    "title": "Run one of your own recordings through Transcribe 2"
   }
+ },
+ "2026-12-09": {
+  "items": [
+   {
+    "explainer": "Researchers used NASA's TEMPO satellite, which measures nitrogen oxides over North America every hour, to estimate emissions from the Colossus 2 data center in Memphis. Single passes are too coarse to see one site, so they averaged two weeks of readings at a time, corrected for wind, and calibrated the method against seven power plants that report their own smokestack data. They found an average of about 870 kilograms of NOx per hour, 19 times what the site would emit with standard emissions controls on its gas turbines.",
+    "link": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+    "source": "MIT News",
+    "title": "Satellites can now see an AI data center's air pollution",
+    "why": "It turns the vague question of what AI costs the environment into a measured number about one building, which is the kind of evidence students and clients can actually argue over."
+   },
+   {
+    "explainer": "Earshot takes Cohere's open Transcribe 2 Nano speech model, converts it to ONNX (a portable model format) and quantizes its weights to 4 bits, shrinking it from about 933 MB to about 290 MB. At that size it loads through WebAssembly in a web page and transcribes live, and Willison reports it working in Mobile Safari on an iPhone. The audio never leaves the device.",
+    "link": "https://simonwillison.net/2026/Dec/8/earshot/",
+    "source": "Simon Willison",
+    "title": "Earshot runs speech-to-text inside a phone browser, nothing uploaded",
+    "why": "Free, private transcription in a web page means speaking practice tools no longer have to send student voices to a company's servers."
+   },
+   {
+    "explainer": "The method starts from a guide network, often a transformer that is easy to train, and replaces its layers one by one with parts of a smaller or simpler target network. At each step a similarity metric checks that the new layer produces internal representations close to the old one, so the target inherits how the guide processes data. The team reports the guide does not even need to be trained on the target's task to help, and the work is headed to the NeurIPS conference.",
+    "link": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+    "source": "MIT News",
+    "title": "Network of Theseus swaps a big model's parts for cheaper ones, one layer at a time",
+    "why": "Shrinking capable models onto cheap hardware is what makes on-device, private classroom AI realistic."
+   }
+  ],
+  "policy": {
+   "blurb": "AB 1, the ASSURE Act, tightens the state's frontier model safety rules, while SB 27, the Keeping Human Control of AI Act, proposes compute limits and safety spending minimums on AI research. Neither is campus policy, but California law tends to set the terms for the tools universities buy.",
+   "link": "https://thezvi.substack.com/p/rtfb-california-bills-ab-1-and-sb",
+   "title": "California introduces two frontier AI bills, AB 1 and SB 27"
+  },
+  "tryThisWeek": {
+   "link": "https://huggingface.co/spaces/rjwittams/earshot",
+   "steps": "Open the Earshot demo on your phone, let the roughly 290 MB model load, and read a short paragraph aloud in English and then in a language you are learning. Note which words it misses; those are candidate pronunciation targets, and you have seen what private, on-device speaking feedback looks like before recommending any paid tool.",
+   "title": "Transcribe yourself in a browser with nothing uploaded"
+  }
  }
 }
