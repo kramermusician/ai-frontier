@@ -886,5 +886,36 @@
    "steps": "Open the Earshot demo on your phone, let the roughly 290 MB model load, and read a short paragraph aloud in English and then in a language you are learning. Note which words it misses; those are candidate pronunciation targets, and you have seen what private, on-device speaking feedback looks like before recommending any paid tool.",
    "title": "Transcribe yourself in a browser with nothing uploaded"
   }
+ },
+ "2026-12-10": {
+  "items": [
+   {
+    "explainer": "Pretraining is the first stage of building a language model, when it reads a huge pile of text and learns to predict the next word. Anthropic researchers report that documents about AI going wrong (prompt injection examples, transcripts of misaligned models, safety test material) leave a trace: nudged with an unlikely first word, a freshly pretrained model sometimes continues with output that works against the user. In small research models, removing about 3 percent of the training text cut the rate a grader flagged from 1 to 2 percent down to 0.3 to 0.9 percent.",
+    "link": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "source": "Anthropic Alignment Science",
+    "title": "Some AI misbehavior is learned from reading about AI misbehavior",
+    "why": "It is the clearest evidence yet that a model's habits come from its reading list, which is the plainest way to explain to a class or a client why training data matters."
+   },
+   {
+    "explainer": "Language models tend to reason in text even when a problem needs a solver, such as scheduling or supply chain optimization. AlgoPilot adds two small fine-tuned models in front: one reads the problem and picks among five approaches (plain language, code, or one of three engineering solvers), and one writes a step by step recipe for setting the problem up. On 13 benchmark sets covering 66 problem domains, the authors report average accuracy rising from about 38 percent to 72 percent; these are the team's own results, headed to NeurIPS.",
+    "link": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+    "source": "MIT News",
+    "title": "AlgoPilot teaches a language model to pick the right tool before it starts",
+    "why": "Choosing the method before doing the work is exactly what we ask of students, and it is a concrete example of why the biggest model is not always the fix."
+   },
+   {
+    "explainer": "Tether's research group released two open speech-to-text models, one with about 627 million parameters covering 25 European languages and a 254 million parameter version covering 8. Compressed builds run from 180 MiB to 715 MiB and the page says they run on phones and laptops. The makers report 19 percent fewer errors in English than NVIDIA's Parakeet model of the same size; that is their own evaluation, and the public leaderboard submission is still in progress.",
+    "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+    "source": "Hugging Face Blog",
+    "title": "TranscribePsy2: open speech recognition for 25 European languages that fits on a phone",
+    "why": "Small, open, multilingual transcription is the building block for private pronunciation and speaking practice in a language classroom, though it covers European languages only."
+   }
+  ],
+  "policy": null,
+  "tryThisWeek": {
+   "link": "https://drphilippahardman.substack.com/p/from-task-delegation-to-deep-collaboration",
+   "steps": "Take one activity you plan to teach next week and, before asking for any materials, give the AI your goal and constraints and ask it to compare two or three ways to teach it. Pick one, have it draft, then tell it: do not revise yet, judge this draft against my goal and challenge my own evaluation. Only then ask for one targeted change. Philippa Hardman's write-up of a 67-designer study links this pattern to better designs and less frustration.",
+   "title": "Make the AI argue with your lesson plan before it writes anything"
+  }
  }
 }

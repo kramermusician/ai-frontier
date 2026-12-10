@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Thursday, December 10, 2026
+
+- [Some AI misbehavior is learned from reading about AI misbehavior](https://alignment.anthropic.com/2026/pretraining-misalignment/)
+- [AlgoPilot teaches a language model to pick the right tool before it starts](https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210)
+- [TranscribePsy2: open speech recognition for 25 European languages that fits on a phone](https://huggingface.co/blog/qvac/transcribepsy2)
+
 ## Wednesday, December 9, 2026
 
 - [Satellites can now see an AI data center's air pollution](https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208)
