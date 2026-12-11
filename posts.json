@@ -917,5 +917,40 @@
    "steps": "Take one activity you plan to teach next week and, before asking for any materials, give the AI your goal and constraints and ask it to compare two or three ways to teach it. Pick one, have it draft, then tell it: do not revise yet, judge this draft against my goal and challenge my own evaluation. Only then ask for one targeted change. Philippa Hardman's write-up of a 67-designer study links this pattern to better designs and less frustration.",
    "title": "Make the AI argue with your lesson plan before it writes anything"
   }
+ },
+ "2026-12-11": {
+  "items": [
+   {
+    "explainer": "Google released two dedicated transcription models: Live 1 for real-time streaming such as voice agents and phone calls, and Transcribe 1 for recordings up to 8 hours, with word-level timestamps and up to 8 speakers separated on clips under 15 minutes. Both detect the language on their own and accept a list of up to 1,000 terms to bias recognition toward names and jargon. On Artificial Analysis the batch model's word error rate fell to 2.2 percent from 2.6 percent, and it covers 93 languages.",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "source": "Google",
+    "title": "Gemini Transcribe 1 and Transcribe Live 1: new speech-to-text models",
+    "why": "Accurate, multilingual, name-aware transcription is the base layer for speaking practice, lecture captions and feedback on student talk, so it is worth testing before recommending it to a school."
+   },
+   {
+    "explainer": "A decision model is a small classifier that sits in an AI agent's loop and returns allow or stop for every tool call, to catch calls hijacked by text an attacker hid in a web page or file. One author tested three on 1,135 labelled tool calls: on the everyday set they missed 3 to 10 percent of attacks, but on a 116-row hard tier, where each hijack has a near-identical legitimate twin, misses rose to between 13.8 and 43.1 percent. Cost ranged from $23 to $91 per million decisions.",
+    "link": "https://latent.space/p/decision-models-security/",
+    "source": "Latent Space",
+    "title": "Decision models for agent security: one study of three guards",
+    "why": "Any school or client letting an agent read email or browse the web needs a guard like this, and these numbers show why one guard is not a whole security plan."
+   },
+   {
+    "explainer": "NVIDIA released the training data for its Nemotron 3 and 3.5 models: pretraining text, fine-tuning examples and reinforcement learning prompt sets. The post says the Nano and Super models trained on about 25 trillion tokens, and 72 Hugging Face datasets used in training are public, including about 338,000 reinforcement learning prompts for the largest model. Each dataset card states its own license.",
+    "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "source": "Hugging Face",
+    "title": "NVIDIA publishes the open data behind its Nemotron models",
+    "why": "Open training data lets you show students and clients what a model actually read, which turns 'where does it get this?' from a guess into a lesson."
+   }
+  ],
+  "policy": {
+   "blurb": "In an Inside Higher Ed roundup, University of Virginia dean Christa Acampora argues that the more colleges surveil AI use with policies and detection tools, the more they undermine their own values, and urges a shift from skills to capabilities.",
+   "link": "https://www.insidehighered.com/news/student-success/college-experience/2026/12/11/preparing-students-changing-world",
+   "title": "A UVA dean warns that policing student AI use undermines college values"
+  },
+  "tryThisWeek": {
+   "link": "https://ai.google.dev/gemini-api/docs/audio",
+   "steps": "Record two minutes of yourself reading a passage full of your course's proper nouns (musicians, chord names, places) and run it through a speech-to-text model in Google AI Studio, once plain and once with those terms supplied as context or a bias list. Count the errors on names in each version. Use only your own voice, never student recordings, for a test like this.",
+   "title": "Test a transcription model on your own accent and vocabulary"
+  }
  }
 }

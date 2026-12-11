@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Friday, December 11, 2026
+
+- [Gemini Transcribe 1 and Transcribe Live 1: new speech-to-text models](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
+- [Decision models for agent security: one study of three guards](https://latent.space/p/decision-models-security/)
+- [NVIDIA publishes the open data behind its Nemotron models](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models)
+
 ## Thursday, December 10, 2026
 
 - [Some AI misbehavior is learned from reading about AI misbehavior](https://alignment.anthropic.com/2026/pretraining-misalignment/)
