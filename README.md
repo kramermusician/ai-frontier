@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Saturday, December 12, 2026
+
+- [GPT-6.3 Astra adds a persistent mode that can work on one problem for up to 24 hours](https://openai.com/index/introducing-gpt-6-3-astra)
+- [CANOS-PST and CANOS-Switch: AI that reroutes power around grid bottlenecks](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/)
+- [An agent that writes and tests database queries for you](https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/)
+
 ## Friday, December 11, 2026
 
 - [Gemini Transcribe 1 and Transcribe Live 1: new speech-to-text models](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)

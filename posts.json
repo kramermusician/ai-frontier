@@ -952,5 +952,40 @@
    "steps": "Record two minutes of yourself reading a passage full of your course's proper nouns (musicians, chord names, places) and run it through a speech-to-text model in Google AI Studio, once plain and once with those terms supplied as context or a bias list. Count the errors on names in each version. Use only your own voice, never student recordings, for a test like this.",
    "title": "Test a transcription model on your own accent and vocabulary"
   }
+ },
+ "2026-12-12": {
+  "items": [
+   {
+    "explainer": "Astra is OpenAI's new flagship model in ChatGPT, Codex and the API, at the same price as the last version ($8 per million input tokens, $40 per million output). The new piece is persistent mode: instead of answering within one reasoning budget, the model keeps working on a single request for hours, testing and revising its own attempts; OpenAI says it lifted a set of open math research problems from 67.3 percent at max effort to 78.5 percent with 24 hours per problem. It also takes audio directly as tokens and reads video by encoding consecutive frames together.",
+    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "source": "OpenAI",
+    "title": "GPT-6.3 Astra adds a persistent mode that can work on one problem for up to 24 hours",
+    "why": "Paying for hours of model time on one task changes the consulting question from which model is smartest to which tasks are worth a day of machine work."
+   },
+   {
+    "explainer": "Two models take a snapshot of a power grid and suggest control settings, one for phase-shifting transformers and one for substation switches, to move electricity around overloaded lines. Each pairs a graph neural network, which treats the grid as nodes and connections, with a built-in power-flow solver so its suggestions obey the physics. In simulation on a synthetic network of over a thousand substations, the transformer model cut line overloads by 31 percent, matching a traditional optimizer but 2 to 3 orders of magnitude faster.",
+    "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "source": "Google DeepMind",
+    "title": "CANOS-PST and CANOS-Switch: AI that reroutes power around grid bottlenecks",
+    "why": "It is a clear classroom example of AI checked by physics instead of trusted on its own, and the authors say plainly it is not ready for live grids."
+   },
+   {
+    "explainer": "The datasette-graphql plugin puts a GraphQL endpoint, a structured query language, on top of a SQLite database, and its new release gives Datasette Agent tools to compose and test those queries. You describe what you want, the agent drafts a query, runs it, and fixes it against the real data. The demo video shows the model working around a badly shaped table instead of failing on it.",
+    "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+    "source": "Simon Willison",
+    "title": "An agent that writes and tests database queries for you",
+    "why": "An agent that queries your own course or client data is only as good as that data, which makes cleaning the data the first consulting deliverable."
+   }
+  ],
+  "policy": {
+   "blurb": "A bipartisan House bill from Reps. Josh Gottheimer and John Moolenaar would make platforms such as Hugging Face and GitHub collect a downloader's name, country, affiliation, verified email and phone for covered models from or derived from foreign entities of concern, according to a Latent Space summary. Any campus lab or classroom that runs open models locally would be on the hook.",
+   "link": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+   "title": "TRACE Act would require ID to download some open-weight AI models"
+  },
+  "tryThisWeek": {
+   "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "steps": "Pick one real job you do with AI, such as turning a transcript into a ten-question listening quiz. Run it on two models or two effort settings, and note for each the cost or tokens shown, the minutes it ran, and the minutes you spent fixing the result. The cheaper run is the one with the lower total, your fix-up time included.",
+   "title": "Price a task, not a token"
+  }
  }
 }
