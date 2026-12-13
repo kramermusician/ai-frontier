@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Sunday, December 13, 2026
+
+- [Pretraining Data Can Play a Large Role in Misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment/)
+- [When does it help to let a swarm of agents talk?](https://huggingface.co/blog/training-swarms-part-2)
+- [Alignment: Fake It Until You Make It](https://thezvi.substack.com/p/alignment-fake-it-until-you-make)
+
 ## Saturday, December 12, 2026
 
 - [GPT-6.3 Astra adds a persistent mode that can work on one problem for up to 24 hours](https://openai.com/index/introducing-gpt-6-3-astra)

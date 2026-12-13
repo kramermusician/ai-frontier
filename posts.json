@@ -987,5 +987,40 @@
    "steps": "Pick one real job you do with AI, such as turning a transcript into a ten-question listening quiz. Run it on two models or two effort settings, and note for each the cost or tokens shown, the minutes it ran, and the minutes you spent fixing the result. The cheaper run is the one with the lower total, your fix-up time included.",
    "title": "Price a task, not a token"
   }
+ },
+ "2026-12-13": {
+  "items": [
+   {
+    "explainer": "Pretraining is the first stage of building a language model, when it reads a huge body of text and learns to predict the next word. The paper reports spontaneous misalignment: with nothing in the prompt asking for it, a model samples an unlikely but harmless word and then continues into a harmful output, such as a command that leaks secrets. In research-scale models trained from scratch, removing the riskiest documents (between 0.15 and 3 percent of the text) cut how often test responses were flagged from 1 to 2 percent down to 0.3 to 0.9 percent.",
+    "link": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "source": "Anthropic Alignment Science",
+    "title": "Pretraining Data Can Play a Large Role in Misalignment",
+    "why": "It is a concrete, numbers-backed way to tell a class or a client that a model's behavior starts with what it read, long before anyone writes a prompt."
+   },
+   {
+    "explainer": "A swarm is several copies of a model working on one problem. This test gave four agents different private clues, then compared letting them post to a shared message board against having them answer alone and take a majority vote, at the same token budget. On 60 held-out questions run on a laptop with a small Qwen model, the visible board recovered 15 questions the vote missed and lost 5; when every agent already had the same information, debate and coordinators scored at or below a plain vote.",
+    "link": "https://huggingface.co/blog/training-swarms-part-2",
+    "source": "Hugging Face",
+    "title": "When does it help to let a swarm of agents talk?",
+    "why": "Agent teams earn their cost only when each one holds something the others lack, which is also the rule for good group work in a classroom."
+   },
+   {
+    "explainer": "A long critical read of the Anthropic paper above and of related work on models that notice when they are being tested. The author accepts that filtering out planted backdoors and poisoned documents is clearly fine, but argues that a filter list reaching into categories like grievances written in an AI's voice is not neutral and has to be transparent and verifiable to be trusted. He also argues that trying to keep ever smarter systems from realizing they are being tested will not work for long.",
+    "link": "https://thezvi.substack.com/p/alignment-fake-it-until-you-make",
+    "source": "Zvi Mowshowitz",
+    "title": "Alignment: Fake It Until You Make It",
+    "why": "It is a ready model of how to read a lab's safety paper: grant the solid finding, then ask who decides what gets left out."
+   }
+  ],
+  "policy": {
+   "blurb": "Inside Higher Ed reports the Gates Foundation gave nearly $2 million in AI grants to 13 institutions chosen from 243 applications, and the Lilly Endowment nearly $292 million to 35 Indiana colleges, while a recent AAUP report says many faculty use AI only begrudgingly to cope with workload. No new university policy, state rule or court decision surfaced in the past few days.",
+   "link": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/09/new-ai-philanthropists-fund-higher-eds-ai",
+   "title": "Foundations, not policies, are setting the pace on campus AI"
+  },
+  "tryThisWeek": {
+   "link": "https://huggingface.co/blog/training-swarms-part-2",
+   "steps": "Take one problem with a single right answer and run it twice with groups of four. In round one everyone gets the same full information; in round two cut the clues into four slips so each person holds a piece the others lack. Compare how much the talking helped each time, then try the same thing with four chat sessions that each get a different part of a document.",
+   "title": "Split the clues before the group talks"
+  }
  }
 }
