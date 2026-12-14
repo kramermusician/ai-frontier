@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Monday, December 14, 2026
+
+- [GPT-6.3 Astra: sound and video as input, and a mode that works for hours](https://openai.com/index/introducing-gpt-6-3-astra/)
+- [AlphaFold Kinome maps which enzyme flips which switch in a cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)
+- [A lab raises its own risk ratings for a model it has not released](https://www.anthropic.com/news/risk-report-updates)
+
 ## Sunday, December 13, 2026
 
 - [Pretraining Data Can Play a Large Role in Misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment/)

@@ -1022,5 +1022,40 @@
    "steps": "Take one problem with a single right answer and run it twice with groups of four. In round one everyone gets the same full information; in round two cut the clues into four slips so each person holds a piece the others lack. Compare how much the talking helped each time, then try the same thing with four chat sessions that each get a different part of a document.",
    "title": "Split the clues before the group talks"
   }
+ },
+ "2026-12-14": {
+  "items": [
+   {
+    "explainer": "OpenAI's new flagship model reads audio directly as tokens, the same small units it uses for text, and encodes video frames together so a clip costs fewer tokens than frame-by-frame reading. A new persistent mode lets it work on one request for hours, sometimes more than a day, checking its own progress. Most of the benchmark comparisons are OpenAI's own, and on two outside measures a rival model still scores slightly higher; the price is unchanged at $8 in and $40 out per million tokens.",
+    "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "source": "OpenAI",
+    "title": "GPT-6.3 Astra: sound and video as input, and a mode that works for hours",
+    "why": "A model that listens to a recording itself, with Edu plans included in the rollout, changes what you can ask it about a student performance or a spoken answer."
+   },
+   {
+    "explainer": "Kinases are enzymes that switch proteins on and off by attaching a phosphate tag, and for more than 95 percent of known tag sites nobody knows which kinase does it. This model, built on AlphaFold 3, ranks all 372 human kinases for a given site; a known kinase typically lands in its top 12, against the top 33 for lab screens. It also gives each site a trust score and tells scientists to hold off where its guess is weak.",
+    "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "source": "Google DeepMind",
+    "title": "AlphaFold Kinome maps which enzyme flips which switch in a cell",
+    "why": "The trust score is the teachable part: a tool that says when not to rely on it is the standard to ask of any AI you bring into a classroom."
+   },
+   {
+    "explainer": "Anthropic updated the risk report it published in August. It moved its alignment risk rating, meaning the chance a model pursues goals its makers did not intend, from very low to low, and its rating for AI speeding up AI research from low to uncertain, citing an internal model it calls Model 7. There are no numeric scores; the stated steps are a delay in training the next model until January and a 14-day wait before new models are used for capabilities research.",
+    "link": "https://www.anthropic.com/news/risk-report-updates",
+    "source": "Anthropic",
+    "title": "A lab raises its own risk ratings for a model it has not released",
+    "why": "It is a rare case of a vendor publishing bad news about its own product, and a useful example when a client asks how seriously the labs take their own warnings."
+   }
+  ],
+  "policy": {
+   "blurb": "Public records show the department will pay two technology companies a combined $107 million to help screen Office for Civil Rights complaints that attorneys used to read, about a year after nearly half the office's staff was laid off. Advocates say the first read of a complaint needs human judgment and follow-up questions.",
+   "link": "https://www.insidehighered.com/news/quick-takes/2026/12/14/ed-uses-ai-review-civil-rights-complaints",
+   "title": "Education Department turns to AI and contractors to review civil rights complaints"
+  },
+  "tryThisWeek": {
+   "link": "https://shot-scraper.datasette.io/en/stable/video.html",
+   "steps": "Simon Willison's shot-scraper tool now has a video command: you describe scenes in a short YAML file (a page address, what to wait for, pauses and clicks) and it records the browser as a video. Ask your coding agent to read the output of shot-scraper video --help, write a storyboard for one of your web tools, and run shot-scraper video storyboard.yml --mp4. You get a clip you can show a class or a client without rehearsing a live demo.",
+   "title": "Have an agent film a 30-second demo of something you built"
+  }
  }
 }
