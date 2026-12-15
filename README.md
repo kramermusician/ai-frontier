@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Tuesday, December 15, 2026
+
+- [Skydive: ChatGPT watches a live video of your Mac and works it in real time](https://openai.com/index/meet-skydive)
+- [Programmatic Inference: the model writes a checker before it answers](https://huggingface.co/blog/ibm-research/programmatic-inference)
+- [What does AI literacy mean? Cal State asked 238 people](https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/15/what-does-ai-literacy-mean)
+
 ## Monday, December 14, 2026
 
 - [GPT-6.3 Astra: sound and video as input, and a mode that works for hours](https://openai.com/index/introducing-gpt-6-3-astra/)
