@@ -1092,5 +1092,40 @@
    "steps": "Pick one prompt you reuse for class materials and list every requirement in it that a person could count or verify, such as length, number of items, or words that must appear. Ask your chatbot to write a short Python script that checks a draft against that list, then run your next three drafts through it and note which rule breaks most often. Put that rule first in the prompt, or fix it by hand every time.",
    "title": "Write the checks before you ask"
   }
+ },
+ "2026-12-16": {
+  "items": [
+   {
+    "explainer": "Lyria 4 first breaks audio into timestamped sections and tags the instruments, tempo, style and lyrics in each, then drafts a full outline (intro, verse, chorus, bridge, outro, with BPM and instrumentation) before it generates sound. Because that plan stays in place, you can redo one section, swap one instrument stem or flip the genre without regenerating the whole track. It takes your own instrumental stem or a 5 to 20 second clip as an anchor and renders 48kHz audio up to five minutes long.",
+    "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "source": "Google DeepMind",
+    "title": "Lyria 4: a music model that writes a song plan before it plays a note",
+    "why": "Editing by section and stem turns AI music into something a songwriting or production class can critique decision by decision, not just accept or reject."
+   },
+   {
+    "explainer": "The authors define expertise as domain knowledge used well under uncertainty, and give students five roles that each leave evidence of thinking: Explorer (a first sketch), Editor (a revision plus a note on why), Critic (an annotated comparison), Verifier (a judgment backed by evidence) and Architect (instructions another person or an AI must follow). They are inviting K-12 and college teachers to try the roles in one lesson they already plan to teach and report back.",
+    "link": "https://nickpotkalitsky.substack.com/p/developing-expertise-in-an-ai-rich",
+    "source": "Educating AI (Potkalitsky and Hoskinson)",
+    "title": "Five roles for students in an AI-rich lesson, and a call for teachers to test them",
+    "why": "The Editor's note on why a change was made is a cheap fix for the problem of AI-polished drafts that hide what the student actually decided."
+   },
+   {
+    "explainer": "Tag each checkable claim, Retrieve the original source, Assess whether that source fits the claim, Corroborate with an independent source, and Explain the verdict in a short evidence log (supported, partly supported, unsupported, outdated or unverifiable). The worked example takes a confident chatbot statistic about invented citations, finds no study behind it, and rewrites the sentence without the number.",
+    "link": "https://onlinelearningconsortium.org/olc-insights/2026/12/trace-framework/",
+    "source": "Online Learning Consortium",
+    "title": "TRACE: a five-step evidence check for anything a chatbot tells a student",
+    "why": "The evidence log is a ready-made assignment format that makes a student's checking visible, which is the part a teacher can actually grade."
+   }
+  ],
+  "policy": {
+   "blurb": "AI-related academic offenses rose from 19 in 2024 to 24 in 2025 and 36 in 2026, now 21 percent of all offenses, yet the university has no campus-wide student AI policy; the ombud says one rule would be hard because detectors are unreliable and courses differ, and the provost's office is drafting expectations that may vary by assignment.",
+   "link": "https://www.govtech.com/education/higher-ed/academic-offenses-prompt-university-of-kentucky-to-review-ai-policy",
+   "title": "University of Kentucky reviews AI rules as AI cases rise"
+  },
+  "tryThisWeek": {
+   "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "steps": "Export an 8 bar instrumental loop (no vocals; the API takes instrumental uploads only) and upload it in the Music Playground in Google AI Studio, if your account has access. Ask for the song plan first and read the outline it proposes, then change one section and regenerate only that window. Write down one thing it heard correctly in your groove and one thing a bandmate would have done differently.",
+   "title": "Hand Lyria 4 one of your own loops"
+  }
  }
 }

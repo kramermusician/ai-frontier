@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Wednesday, December 16, 2026
+
+- [Lyria 4: a music model that writes a song plan before it plays a note](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/)
+- [Five roles for students in an AI-rich lesson, and a call for teachers to test them](https://nickpotkalitsky.substack.com/p/developing-expertise-in-an-ai-rich)
+- [TRACE: a five-step evidence check for anything a chatbot tells a student](https://onlinelearningconsortium.org/olc-insights/2026/12/trace-framework/)
+
 ## Tuesday, December 15, 2026
 
 - [Skydive: ChatGPT watches a live video of your Mac and works it in real time](https://openai.com/index/meet-skydive)
