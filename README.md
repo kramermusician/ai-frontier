@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Thursday, December 17, 2026
+
+- [Gemini Titanium: a model trained to find, exploit and patch software bugs](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
+- [Gemini Live 1 and Live Duplex 1: voice models that listen while they talk](https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/)
+- [DeepSeek V4.1 Flash 1214: open weights, parallel tool calls, computer use](https://api-docs.deepseek.com/news/news261214)
+
 ## Wednesday, December 16, 2026
 
 - [Lyria 4: a music model that writes a song plan before it plays a note](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/)

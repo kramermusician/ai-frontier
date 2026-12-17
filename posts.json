@@ -1127,5 +1127,40 @@
    "steps": "Export an 8 bar instrumental loop (no vocals; the API takes instrumental uploads only) and upload it in the Music Playground in Google AI Studio, if your account has access. Ask for the song plan first and read the outline it proposes, then change one section and regenerate only that window. Write down one thing it heard correctly in your groove and one thing a bandmate would have done differently.",
    "title": "Hand Lyria 4 one of your own loops"
   }
+ },
+ "2026-12-17": {
+  "items": [
+   {
+    "explainer": "Titanium is a Gemini model trained specifically for security work: finding vulnerabilities, testing whether they can really be exploited, running authorized penetration tests, writing patches, reverse engineering compiled programs and probing other AI systems with hidden instructions. Google says Chrome's team used it to find 140 previously unknown bugs in Chromium, and that on a benchmark of known bugs in Chrome's JavaScript engine it turned 33 of 52 into working code execution (63.5%). Access is limited to vetted partners, at $6 per million input tokens and $30 per million output.",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "source": "Google",
+    "title": "Gemini Titanium: a model trained to find, exploit and patch software bugs",
+    "why": "The same skill that defends software can attack it, so this is the clearest current example for explaining dual-use AI and why some models ship to a waiting list instead of the public."
+   },
+   {
+    "explainer": "Google shipped two real-time speech-to-speech models. Duplex 1 is full duplex: it sees, listens and speaks at the same time instead of waiting for you to stop, so it can be interrupted like a person; Live 1 is built for production voice agents in more than 70 languages. Independent testers measured about half a second to the first word of audio, and list Live 1 at about $3.59 per hour of input audio.",
+    "link": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+    "source": "Latent Space (AI News)",
+    "title": "Gemini Live 1 and Live Duplex 1: voice models that listen while they talk",
+    "why": "A conversation partner that can be interrupted mid-sentence is much closer to real speaking practice for language learners than turn-by-turn voice chat."
+   },
+   {
+    "explainer": "DeepSeek updated its open-weight model so an agent can call several tools at once instead of one after another, which cuts the wall-clock time of long tasks without writing more output. It also adds computer use (reading the screen and operating apps in the background) and the weights are free to download from Hugging Face. DeepSeek says it rivals open models several times its size but still trails the leading closed models.",
+    "link": "https://api-docs.deepseek.com/news/news261214",
+    "source": "DeepSeek",
+    "title": "DeepSeek V4.1 Flash 1214: open weights, parallel tool calls, computer use",
+    "why": "Open weights mean a school or a client can run a capable agent on its own hardware, which changes the privacy conversation in any AI rollout."
+   }
+  ],
+  "policy": {
+   "blurb": "The State University of New York's system policy on artificial intelligence requires each campus to publish or update its AI policies by December 31, 2026, with a possible one-time extension of up to two months on written request.",
+   "link": "https://www.suny.edu/sunypp/documents.cfm?doc_id=933",
+   "title": "SUNY campuses face a December 31 deadline to publish AI policies"
+  },
+  "tryThisWeek": {
+   "link": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/",
+   "steps": "Take today's Hormuz story, where Iran's Guards say five tankers hit mines and US Central Command says none did, and ask a chatbot what happened. Then have students (or yourself) check its answer against both original statements and write one line on which claim it repeated, which it dropped, and how it handled the disagreement. It takes about 30 minutes and shows quickly whether a tool reports a dispute or quietly picks a side.",
+   "title": "Run a two-source contradiction drill"
+  }
  }
 }
