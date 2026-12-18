@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Friday, December 18, 2026
+
+- [Claude Conjectures: 2.3 million AI research leads narrowed to 270 biology conjectures, with up to $100M to test them](https://latent.space/p/ainews-claude-conjectures)
+- [For Arabic transcription, writing the instruction in Arabic cut word errors](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts)
+- [LARS: fine-tuning a model on small devices by summarizing its working memory](https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217)
+
 ## Thursday, December 17, 2026
 
 - [Gemini Titanium: a model trained to find, exploit and patch software bugs](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)

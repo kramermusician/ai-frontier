@@ -1162,5 +1162,40 @@
    "steps": "Take today's Hormuz story, where Iran's Guards say five tankers hit mines and US Central Command says none did, and ask a chatbot what happened. Then have students (or yourself) check its answer against both original statements and write one line on which claim it repeated, which it dropped, and how it handled the disagreement. It takes about 30 minutes and shows quickly whether a tool reports a dispute or quietly picks a side.",
    "title": "Run a two-source contradiction drill"
   }
+ },
+ "2026-12-18": {
+  "items": [
+   {
+    "explainer": "Anthropic ran Claude agents for 11 weeks over public genomic and protein data. The agents generated an estimated 2.3 million leads, other agents checked the literature and data, and scientists helped narrow them to 270 published conjectures, including a possible 23rd genetically encoded amino acid. Grants of $120,000 plus $100,000 in model credits per conjecture open to universities and nonprofits, with reviews starting January 2027.",
+    "link": "https://latent.space/p/ainews-claude-conjectures",
+    "source": "Latent Space",
+    "title": "Claude Conjectures: 2.3 million AI research leads narrowed to 270 biology conjectures, with up to $100M to test them",
+    "why": "This is AI as a hypothesis generator with humans as the filter, the same division of labor worth teaching students: the model proposes, people decide what is worth testing."
+   },
+   {
+    "explainer": "Nemotron 3.5 Transcribe is a speech model that takes a text instruction alongside the audio. On 6,189 Arabic clips, the same request written in Arabic instead of English lowered the word error rate from 56.55% to 45.27%, and clips that came out mostly in the wrong script fell from 2,317 to 422. In one case the English instruction produced Tamil script.",
+    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "source": "Hugging Face (NVIDIA)",
+    "title": "For Arabic transcription, writing the instruction in Arabic cut word errors",
+    "why": "Anyone using speech-to-text with multilingual students should test the prompt language, not just the model, before trusting a transcript."
+   },
+   {
+    "explainer": "When a model is fine-tuned, it stores intermediate calculations called activations, and those spike memory use. MIT CSAIL's LARS compresses them into a smaller summary, using about 77% of the GPU memory and 53% of the CPU memory of leading parameter-efficient methods, at a small accuracy cost compared with LoRA. They tested it on a Raspberry Pi 5.",
+    "link": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+    "source": "MIT News",
+    "title": "LARS: fine-tuning a model on small devices by summarizing its working memory",
+    "why": "Cheaper on-device training is what makes private, local AI tools realistic for schools that cannot send student data to the cloud."
+   }
+  ],
+  "policy": {
+   "blurb": "The FTC said Google agreed to let schools and educators switch off AI features when students use its search engine, reversing a plan to cut Search access for schools that rejected AI, as part of a $1 billion settlement over student privacy violations.",
+   "link": "https://www.democracynow.org/2026/12/17/headlines",
+   "title": "FTC settlement: Google will let schools turn off AI features in Search"
+  },
+  "tryThisWeek": {
+   "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "steps": "Record a one-minute voice memo in a language you are learning, then transcribe it twice with a tool that accepts a prompt or language setting (Whisper's initial prompt or language flag works): once with English instructions, once with instructions written in the target language. Compare the two transcripts line by line and note which errors disappear.",
+   "title": "Test your transcription prompt in the target language"
+  }
  }
 }
