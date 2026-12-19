@@ -1197,5 +1197,40 @@
    "steps": "Record a one-minute voice memo in a language you are learning, then transcribe it twice with a tool that accepts a prompt or language setting (Whisper's initial prompt or language flag works): once with English instructions, once with instructions written in the target language. Compare the two transcripts line by line and note which errors disappear.",
    "title": "Test your transcription prompt in the target language"
   }
+ },
+ "2026-12-19": {
+  "items": [
+   {
+    "explainer": "A classifier read 150,000 internal agent sessions from April through November and labeled every research design decision the agent made by itself. Then 94 researchers took a multiple-choice quiz about decisions from their own sessions in the past week. They were unsure 43% of the time, and of the answers they attempted, 45% were right, where guessing gives 33%.",
+    "link": "https://openai.com/index/human-oversight-of-ai-research",
+    "source": "OpenAI",
+    "title": "OpenAI measured how well its own researchers track what their coding agents decide",
+    "why": "If professional researchers lose track of what an agent chose for them, students and clients will too, so the habit to teach is asking the agent what it decided."
+   },
+   {
+    "explainer": "Google (Gemini Live Duplex 1, Dec 16), Thinking Machines (Inkling Interaction, Dec 17) and OpenAI (GPT-Live-1.2) released models that listen, watch and speak at the same time, without waiting for turns. OpenAI says its model decides several times a second whether to speak, keep listening or pause, and hands harder requests to a slower reasoning model in the background. OpenAI's base price is $3 an hour for audio and $4.20 with video; the benchmark figures in the post come from one firm, Artificial Analysis.",
+    "link": "https://latent.space/p/ainews-gpt-live-1-2/",
+    "source": "Latent Space",
+    "title": "Three full-duplex voice and video models in three days",
+    "why": "A conversation partner that can interrupt, wait and watch for a few dollars an hour changes what speaking practice for language learners can look like."
+   },
+   {
+    "explainer": "A management professor at Davenport University describes a workflow: load the activity questions and slide headings into an approved AI tool before class, paste in each group's written answers, and get a five to seven slide draft of agreements, differences and open questions. With the setup done in advance, his test took about three and a half minutes; the first attempt took about 13. He used sample answers, not real students, and says the test did not measure learning.",
+    "link": "https://onlinelearningconsortium.org/olc-insights/2026/12/ai-to-debrief/",
+    "source": "Online Learning Consortium",
+    "title": "Using AI to draft the debrief slides while groups are still reporting",
+    "why": "It is a low-risk pattern worth trying in a discussion class, as long as the teacher reads the draft before showing it."
+   }
+  ],
+  "policy": {
+   "blurb": "A December 16 announcement from the State University of New York chancellor sets out next steps on AI and student learning. Every SUNY institution must publish an AI policy or update its existing one by December 31, 2026, with a one-time extension of up to two months available for good cause.",
+   "link": "https://www.suny.edu/suny-news/press-releases/12-26/12-16-26-2/",
+   "title": "SUNY campuses face a December 31 deadline to publish or update AI policies"
+  },
+  "tryThisWeek": {
+   "link": "https://openai.com/index/human-oversight-of-ai-research",
+   "steps": "After your next long session with a coding or writing agent, ask it to list five choices it made without asking you, each as a multiple-choice question with three options, and to hold back the answers. Answer from memory, then ask for the key. Count how many you got right and how many choices the agent never mentioned in its final summary.",
+   "title": "Quiz yourself on what your AI agent decided"
+  }
  }
 }

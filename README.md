@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Saturday, December 19, 2026
+
+- [OpenAI measured how well its own researchers track what their coding agents decide](https://openai.com/index/human-oversight-of-ai-research)
+- [Three full-duplex voice and video models in three days](https://latent.space/p/ainews-gpt-live-1-2/)
+- [Using AI to draft the debrief slides while groups are still reporting](https://onlinelearningconsortium.org/olc-insights/2026/12/ai-to-debrief/)
+
 ## Friday, December 18, 2026
 
 - [Claude Conjectures: 2.3 million AI research leads narrowed to 270 biology conjectures, with up to $100M to test them](https://latent.space/p/ainews-claude-conjectures)
