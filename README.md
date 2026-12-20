@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Sunday, December 20, 2026
+
+- [An AI agent earned an associate degree, and one of its professors answers](https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/18/professor-discusses-ai-agent-passed-her)
+- [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/)
+- [SmolSwarm: four small models trained on their own best teamwork](https://huggingface.co/blog/smolswarm)
+
 ## Saturday, December 19, 2026
 
 - [OpenAI measured how well its own researchers track what their coding agents decide](https://openai.com/index/human-oversight-of-ai-research)

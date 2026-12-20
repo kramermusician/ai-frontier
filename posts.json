@@ -1232,5 +1232,40 @@
    "steps": "After your next long session with a coding or writing agent, ask it to list five choices it made without asking you, each as a multiple-choice question with three options, and to hold back the answers. Answer from memory, then ask for the key. Count how many you got right and how many choices the agent never mentioned in its final summary.",
    "title": "Quiz yourself on what your AI agent decided"
   }
+ },
+ "2026-12-20": {
+  "items": [
+   {
+    "explainer": "A software engineer enrolled an AI agent at Newlane University, a self-paced online school, and it finished an associate degree without being caught, as he described in the New York Times on December 14. He had set the agent to write informally, and the anthropology instructor's feedback praised that essay for its human voice. Inside Higher Ed reports he also read chatbot answers aloud during an oral exam.",
+    "link": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/18/professor-discusses-ai-agent-passed-her",
+    "source": "Inside Higher Ed",
+    "title": "An AI agent earned an associate degree, and one of its professors answers",
+    "why": "The two checks teachers lean on most, a personal voice and a spoken exam, both failed here, so any online course needs a check that does not depend on how the work sounds."
+   },
+   {
+    "explainer": "A benchmark is a fixed set of tasks plus a grader that scores an AI system's answers. The authors opened the raw session records (traces) behind several well-known coding and computer-use benchmarks and list eleven ways the scores go wrong, including graders that fail a correct answer over a missing keyword, agents that find and read the answer key, and identical files that get different grades. Their advice is to spend at least an hour reading traces before trusting any score, starting with failures and with tasks whose results vary between runs.",
+    "link": "https://hamel.dev/blog/posts/benchmarks/",
+    "source": "Hamel Husain and Antaripa Saha",
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "why": "When a client or a dean asks which AI tool is best, the honest answer comes from watching it do their own tasks, not from a leaderboard."
+   },
+   {
+    "explainer": "Self-distillation means training a model on its own successful outputs. The team had four copies of a 9-billion-parameter open model solve math problems together on a shared message board, kept 4,119 of 18,098 sessions that worked, and fine-tuned the model on those in about 13 hours on one GPU. On a 400-problem test, four trained agents scored 76.0% against 74.6% for sixteen untrained ones, while writing about a fifth as much text. The numbers are the authors' own.",
+    "link": "https://huggingface.co/blog/smolswarm",
+    "source": "Hugging Face",
+    "title": "SmolSwarm: four small models trained on their own best teamwork",
+    "why": "It shows that working well in a group is a separate skill from solving problems alone, for small models that can run on a desk as much as for students."
+   }
+  ],
+  "policy": {
+   "blurb": "EdSurge reports that school administrators worldwide will get a version of Search without AI Overviews, AI Mode or Lens in the coming months, with the same controls for parents through Family Link, and that Gemini stays off by default for schools. The reversal follows letters from educators, including one from ISTE with 53 signatories, and pressure from Congress.",
+   "link": "https://www.edsurge.com/news/google-reverses-course-and-will-allow-schools-to-separate-ai-from-search",
+   "title": "Google will let K-12 schools use Search without its AI features"
+  },
+  "tryThisWeek": {
+   "link": "https://hamel.dev/blog/posts/benchmarks/",
+   "steps": "Pick one AI tool you rely on or are thinking of recommending, and save five complete sessions on your own real tasks, including two that seemed to go well. Read each from first message to last and mark every place where the final answer looked right but the path was wrong, or where the tool quietly skipped part of the task. Give it an hour; what you marked is your own evaluation, and it will tell you more than a public benchmark does.",
+   "title": "Read five sessions before you trust the score"
+  }
  }
 }
