@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Monday, December 21, 2026
+
+- [The causal evidence on AI in education has more than doubled, and it still says: careful](https://scale.stanford.edu/ai/evidence-base-review/evidence-base-ai-k12-november-review)
+- [Gemini Helium: a cheaper model built to run as many parallel helpers](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+- [Why no harm so far does not mean low risk later](https://thezvi.substack.com/p/lack-of-observed-active-damage-from)
+
 ## Sunday, December 20, 2026
 
 - [An AI agent earned an associate degree, and one of its professors answers](https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/18/professor-discusses-ai-agent-passed-her)

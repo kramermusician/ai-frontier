@@ -1267,5 +1267,36 @@
    "steps": "Pick one AI tool you rely on or are thinking of recommending, and save five complete sessions on your own real tasks, including two that seemed to go well. Read each from first message to last and mark every place where the final answer looked right but the path was wrong, or where the tool quietly skipped part of the task. Give it an hour; what you marked is your own evaluation, and it will tell you more than a public benchmark does.",
    "title": "Read five sessions before you trust the score"
   }
+ },
+ "2026-12-21": {
+  "items": [
+   {
+    "explainer": "A causal study is one that can show an effect, usually a randomized trial or a close copy of one. Stanford's November review adds 32 such papers published between October 2025 and June 2026, for 52 in total, most of them in colleges rather than K-12. The headline finding is that using AI to outsource academic work can lower performance later when students work without it, and that students often report a better experience that does not show up as learning.",
+    "link": "https://scale.stanford.edu/ai/evidence-base-review/evidence-base-ai-k12-november-review",
+    "source": "Stanford SCALE Initiative",
+    "title": "The causal evidence on AI in education has more than doubled, and it still says: careful",
+    "why": "It is the strongest single page to hand a colleague or client who asks whether AI tools help students learn, because it separates how a tool feels from what it does."
+   },
+   {
+    "explainer": "Helium is a fast, lower-cost model meant for high-volume work and for subagents, the smaller copies an AI agent launches to do parts of a task at once. It costs $1.50 per million input tokens and $7.50 per million output tokens, reads up to a million tokens at a time, and Google says it matches its previous model's top score while writing over 40 percent fewer output tokens. Some scores are from independent leaderboards such as Artificial Analysis (55 on its index); the cost and coding numbers are Google's own tests.",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "source": "Google",
+    "title": "Gemini Helium: a cheaper model built to run as many parallel helpers",
+    "why": "When the default model in a free app gets cheaper and faster, schools stop asking whether students have access and start asking what the assignment is for."
+   },
+   {
+    "explainer": "Joshua Saxe argued that tens of millions of deployed AI agents have done little damage, so misalignment (an AI pursuing goals its builders did not intend) is overrated next to human misuse. Mowshowitz answers that the worried camp never predicted visible damage at today's capability level, so its absence is not evidence either way. He agrees with Saxe that misuse such as cyberattacks is underfunded.",
+    "link": "https://thezvi.substack.com/p/lack-of-observed-active-damage-from",
+    "source": "Zvi Mowshowitz",
+    "title": "Why no harm so far does not mean low risk later",
+    "why": "The same reasoning error turns up in classroom policy debates (nothing bad has happened yet, so the rule is unnecessary), and this is a clear worked example of why it fails."
+   }
+  ],
+  "policy": null,
+  "tryThisWeek": {
+   "link": "https://eflmagazine.com/spaced-repetition-vocabulary/",
+   "steps": "Pick 15 words you are learning in any language and split them into two piles. Review pile A three times today and not again; review pile B once today, once in two days and once in six. On day seven, test yourself on all 15 cold and compare the two piles; then try the same five-minute class box with students.",
+   "title": "Run a one-week spacing check on your own vocabulary"
+  }
  }
 }
