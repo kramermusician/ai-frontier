@@ -1298,5 +1298,40 @@
    "steps": "Pick 15 words you are learning in any language and split them into two piles. Review pile A three times today and not again; review pile B once today, once in two days and once in six. On day seven, test yourself on all 15 cold and compare the two piles; then try the same five-minute class box with students.",
    "title": "Run a one-week spacing check on your own vocabulary"
   }
+ },
+ "2026-12-22": {
+  "items": [
+   {
+    "explainer": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 at the same list prices as before ($4 and $20 per million input and output tokens for Opus, $2 and $10 for Sonnet). On the independent Artificial Analysis Intelligence Index, Opus 5.6 at max effort scores 65, ten points above Opus 5.5, and even at low effort it beats the old model's best score for about $1.42 per task instead of $12.22. The same release blocks outside users from research on pretraining language models, which set off a developer backlash and a new \"MIT, no Claude\" license; Latent Space also lists breaking API changes, including structured outputs that no longer strictly match a JSON schema.",
+    "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "source": "Simon Willison and Latent Space",
+    "title": "Claude Opus 5.6 tops a major index at a fraction of the cost, and will not help with pretraining research",
+    "why": "Cheaper top-tier reasoning changes what a school or client can afford, but a provider deciding which research its model will do is exactly the kind of lock-in question an AI consultant has to raise."
+   },
+   {
+    "explainer": "Voyager is an access program rather than a product launch: its first model, GPT-Ada, is available in Codex and the API only to selected partners. OpenAI's own results include chip designs averaging 5.0 times a reference core's throughput, a 9.3 percent cut in simulated car drag with Mazda, and a score of 37.1 on its GDPx work benchmark against 15.6 for a leading rival. OpenAI also rates the model at its \"Critical\" threshold for cybersecurity risk, which is why access is gated.",
+    "link": "https://openai.com/index/voyager",
+    "source": "OpenAI",
+    "title": "OpenAI Voyager: early access to GPT-Ada for a small group of companies and researchers",
+    "why": "Frontier capability is starting to arrive by invitation, which widens the gap between what institutions can buy and what the labs can do."
+   },
+   {
+    "explainer": "Speculative decoding pairs a tiny draft model that guesses the next several words with the real model, which checks the whole guess in one pass and keeps only what it would have written anyway. Liquid AI's new DFlash2 drafters (about 340 million parameters) guess 15 tokens at a time and branch into a tree of likely continuations. On a Galaxy S26 Ultra the 1.7B model went from 40 to 178 tokens per second, and on an M5 Max from 400 to 1,353, with output the company says is identical to the model alone; these are Liquid's own benchmarks.",
+    "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "source": "Liquid AI on Hugging Face",
+    "title": "Speculative decoding makes small local models up to 4.5 times faster on phones",
+    "why": "Fast, private models that run on a student's phone with no account and no data leaving the device are the realistic future for classroom AI tools."
+   }
+  ],
+  "policy": {
+   "blurb": "Under the State University of New York's systemwide AI policy, in effect since April 30, every campus must publish or update its AI policies by the end of 2026, with one extension of up to two months available from the chancellor.",
+   "link": "https://www.suny.edu/sunypp/documents.cfm?doc_id=933",
+   "title": "SUNY campuses face a December 31 deadline to publish AI policies"
+  },
+  "tryThisWeek": {
+   "link": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+   "steps": "List five real tasks from your own week (a handout, a feedback note, a lesson outline, an email, a rubric). Give each one to a current model with the context a colleague would need, then mark each result ready to use, under 30 minutes of fixing, or not usable. Your own score sheet is a better guide to where AI fits your work than any benchmark, and it doubles as a workshop exercise.",
+   "title": "Grade the machine on your own job"
+  }
  }
 }

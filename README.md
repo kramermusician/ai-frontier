@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Tuesday, December 22, 2026
+
+- [Claude Opus 5.6 tops a major index at a fraction of the cost, and will not help with pretraining research](https://simonwillison.net/2026/Dec/21/claude-5-6/)
+- [OpenAI Voyager: early access to GPT-Ada for a small group of companies and researchers](https://openai.com/index/voyager)
+- [Speculative decoding makes small local models up to 4.5 times faster on phones](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
+
 ## Monday, December 21, 2026
 
 - [The causal evidence on AI in education has more than doubled, and it still says: careful](https://scale.stanford.edu/ai/evidence-base-review/evidence-base-ai-k12-november-review)
