@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Wednesday, December 23, 2026
+
+- [Auditors staged 861 attacks on an AI lab's monitoring, and human reviewers flagged none](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
+- [OpenAI posts a proof of a million-dollar math problem](https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof)
+- [A security guard for AI agents that is mostly ordinary code](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)
+
 ## Tuesday, December 22, 2026
 
 - [Claude Opus 5.6 tops a major index at a fraction of the cost, and will not help with pretraining research](https://simonwillison.net/2026/Dec/21/claude-5-6/)

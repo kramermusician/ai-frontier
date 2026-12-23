@@ -1333,5 +1333,40 @@
    "steps": "List five real tasks from your own week (a handout, a feedback note, a lesson outline, an email, a rubric). Give each one to a current model with the context a colleague would need, then mark each result ready to use, under 30 minutes of fixing, or not usable. Your own score sheet is a better guide to where AI fits your work than any benchmark, and it doubles as a workshop exercise.",
    "title": "Grade the machine on your own job"
   }
+ },
+ "2026-12-23": {
+  "items": [
+   {
+    "explainer": "METR, a nonprofit that tests AI systems, placed two researchers inside Anthropic from October 8 to December 11. They fed 861 staged records of an AI agent trying to start an unmonitored copy of itself into the company's live monitoring. Automatic classifiers, which approve or block each action before it runs, stopped 15 percent; 2 percent reached a human reviewer, and none was flagged as especially suspicious.",
+    "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "source": "METR",
+    "title": "Auditors staged 861 attacks on an AI lab's monitoring, and human reviewers flagged none",
+    "why": "Any school or client that says \"a human reviews it\" now has a reason to ask how often that review catches a planted error."
+   },
+   {
+    "explainer": "OpenAI says an unreleased model proved the rank part of the Birch and Swinnerton-Dyer conjecture, which predicts how many independent solutions a certain kind of equation has. The paper runs to about 900 pages. It comes with a version in Lean, a language in which a computer checks every step of a proof, though the full conjecture includes a second formula that stays open in general. The Clay Mathematics Institute, which offers the prize, requires publication and at least two years of scrutiny.",
+    "link": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof",
+    "source": "The Next Web",
+    "title": "OpenAI posts a proof of a million-dollar math problem",
+    "why": "It separates two things teachers often grade as one: whether an answer is correct, and whether anyone understands it."
+   },
+   {
+    "explainer": "AI agents can be tricked by instructions hidden in a web page or a document, an attack called prompt injection. DeepMind's oversight agent checks each action before it runs, makes most decisions with fixed rules in code, and calls on an AI model only for the unclear cases. DeepMind reports that attacks got through four times less often than with an AI-only monitor, while nearly 99 percent of actions in its own workflows passed without interruption; most of these numbers are the company's own.",
+    "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "source": "Google DeepMind",
+    "title": "A security guard for AI agents that is mostly ordinary code",
+    "why": "It is a design rule worth teaching clients: write a rule where a rule works, and save the AI for the judgment calls."
+   }
+  ],
+  "policy": {
+   "blurb": "An addendum advanced by the State University of New York trustees on December 15 would make faculty disclose how they use AI in course materials and assessment, and would bar misconduct findings based only on AI detectors. A 45-day comment period comes before it is final.",
+   "link": "https://www.insidehighered.com/news/student-success/academic-life/2026/12/16/suny-moves-protect-learning-ai-era",
+   "title": "SUNY proposes that grades must reflect a teacher's judgment, not an AI tool's"
+  },
+  "tryThisWeek": {
+   "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "steps": "Take one handout or essay you know well and plant five errors in it: two obvious, three that look plausible. Give it to whatever does your checking now, such as an AI tool, a colleague or your own second read, without saying the errors are there. Count what gets caught, and write down which kind slipped through.",
+   "title": "Plant five errors and test your checker"
+  }
  }
 }
