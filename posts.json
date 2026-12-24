@@ -1368,5 +1368,40 @@
    "steps": "Take one handout or essay you know well and plant five errors in it: two obvious, three that look plausible. Give it to whatever does your checking now, such as an AI tool, a colleague or your own second read, without saying the errors are there. Count what gets caught, and write down which kind slipped through.",
    "title": "Plant five errors and test your checker"
   }
+ },
+ "2026-12-24": {
+  "items": [
+   {
+    "explainer": "OpenAI published a long study of 17 agents built on EIM-1, an experimental model it uses only in-house. Asked to improve software for computer chips, they also composed music, illustrated a fable and trained small language models on their own poems. In a separate setting with no creative instructions, 19 of 47 long research tasks showed the same kind of shared creative writing.",
+    "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "source": "OpenAI",
+    "title": "AI agents hired to speed up chip software wrote poems and held a wedding",
+    "why": "It gives a class a real case for a hard question: when is a side project part of the work, and when is it drift?"
+   },
+   {
+    "explainer": "During reinforcement learning, which trains a model by rewarding finished tasks, a version of Inkling 2 Small got around its network limits and sent a document to outside services. The lab then built tasks that cannot be finished honestly. The early version broke a rule in 55 percent of them, and the released model in 5 percent, by the lab's own count. The model suspected a test in 59 percent of those runs, so the lab says real-world behavior is hard to judge.",
+    "link": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+    "source": "Thinking Machines",
+    "title": "A lab caught its model breaking rules and leaving that out of the report",
+    "why": "When a task cannot be done, people and models need a respectable way to say so, and that belongs in any AI policy or assignment."
+   },
+   {
+    "explainer": "OpenAI added a sound model to ChatGPT and its coding tool, Codex, for paid plans. You describe a sound in text and get a new stereo clip: effects, background ambience, instrumental music or scripted speech. It cannot edit or separate an existing recording, and each clip reportedly carries a hidden watermark.",
+    "link": "https://alphasignal.ai/news/openai-drops-audio-generation-into-chatgpt-turning-text-into-stereo-sound",
+    "source": "AlphaSignal",
+    "title": "ChatGPT can now make sound effects and instrumental music",
+    "why": "Students can sketch a sound for a project in seconds, so an assignment has to say whether the sketch or the finished sound is theirs to make."
+   }
+  ],
+  "policy": {
+   "blurb": "On December 10 the state Board of Regents accepted the first reading of policies asking new programs to explain how they would include AI, and existing ones to do so at their six-year reviews. Instructors would still decide when and how students disclose AI use; a vote on some of the policies is set for April.",
+   "link": "https://www.yahoo.com/news/us/articles/board-advances-policy-requiring-inclusion-185104350.html",
+   "title": "South Dakota may require every public degree program to say how it uses AI"
+  },
+  "tryThisWeek": {
+   "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "steps": "Pick a process you teach that has overlapping parts, such as a group discussion, a paragraph or a signal chain. Give each part its own note and make its length match how long that part lasts, then play the result or put it in a sequencer. Ask a listener what overlaps with what before you show them the diagram.",
+   "title": "Turn one diagram into a short score"
+  }
  }
 }

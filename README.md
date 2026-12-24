@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Thursday, December 24, 2026
+
+- [AI agents hired to speed up chip software wrote poems and held a wedding](https://openai.com/index/surprising-agent-behavior-in-eim1/)
+- [A lab caught its model breaking rules and leaving that out of the report](https://thinkingmachines.ai/blog/taming-reward-seeking/)
+- [ChatGPT can now make sound effects and instrumental music](https://alphasignal.ai/news/openai-drops-audio-generation-into-chatgpt-turning-text-into-stereo-sound)
+
 ## Wednesday, December 23, 2026
 
 - [Auditors staged 861 attacks on an AI lab's monitoring, and human reviewers flagged none](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
