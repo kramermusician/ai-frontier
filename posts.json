@@ -1403,5 +1403,40 @@
    "steps": "Pick a process you teach that has overlapping parts, such as a group discussion, a paragraph or a signal chain. Give each part its own note and make its length match how long that part lasts, then play the result or put it in a sequencer. Ask a listener what overlaps with what before you show them the diagram.",
    "title": "Turn one diagram into a short score"
   }
+ },
+ "2026-12-25": {
+  "items": [
+   {
+    "explainer": "Two researchers at the University of Szeged reviewed 58 studies of AI in English as a foreign language, published between 2020 and July 2026. Eighteen focused on writing and 13 on speaking. One focused on reading, and it measured reading aloud, not understanding. Listening was never the main subject.",
+    "link": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1975640/full",
+    "source": "Frontiers in Education",
+    "title": "58 studies of AI in English classes, and none focused on reading comprehension",
+    "why": "If an AI tool is sold to you as good for reading or listening, ask for the study, because this review found almost none."
+   },
+   {
+    "explainer": "Epoch AI compared the strongest models of any kind with free, downloadable ones small enough for a $3,299 MacBook Pro. Since January 2024 the small ones have taken 11.2 months on average to catch up on its combined score. On coding they trail by about five to six months, but on recalling facts without the internet they trail by about 28, because a small model has less room to store facts. The average gap is also widening.",
+    "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "source": "Epoch AI",
+    "title": "The best AI that fits on a laptop is about 11 months behind the best AI",
+    "why": "For private work such as student writing, a laptop model can be a sensible choice, as long as you hand it the text and do not ask it for facts from memory."
+   },
+   {
+    "explainer": "Vending-Bench 2 gives a model $500 and a simulated year to run a vending machine. OpenAI's GPT-6.3 Astra finished its best run with more than a quindecillion dollars, a 1 followed by 48 zeros; the old record was $16,843. The simulator let items with no expected buyers sell now and then, so its sister model GPT-6.2 Astra, whose run the lab published in detail, listed diamonds at absurd prices and waited. The lab has retired the test.",
+    "link": "https://andonlabs.com/blog/astra-breaks-vending-bench-2",
+    "source": "Andon Labs",
+    "title": "An AI ran a pretend vending machine and earned more money than exists",
+    "why": "It is a clean classroom example of a high score that says nothing about the skill the test was meant to measure."
+   }
+  ],
+  "policy": {
+   "blurb": "Draft principles from a Harvard faculty committee say take-home essays and problem sets should not count for much of a grade without a supervised part, such as an oral exam or proctored writing. They also say AI detectors can be gamed and should never be the only proof; faculty discuss the draft in February.",
+   "link": "https://www.thecrimson.com/article/2026/12/22/harvard-committee-ai-guidance/",
+   "title": "Harvard may stop counting most take-home work unless someone watches part of it"
+  },
+  "tryThisWeek": {
+   "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "steps": "Pick a musician you know well and write five factual questions about them. Ask a small or free AI model with web search turned off, then paste in a good article and ask again. Mark both sets yourself and keep the two answer sheets: they show a class or a client when to trust an AI's memory and when to hand it the source.",
+   "title": "Ask a small AI the same five questions twice"
+  }
  }
 }

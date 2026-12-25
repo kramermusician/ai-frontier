@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Friday, December 25, 2026
+
+- [58 studies of AI in English classes, and none focused on reading comprehension](https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1975640/full)
+- [The best AI that fits on a laptop is about 11 months behind the best AI](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
+- [An AI ran a pretend vending machine and earned more money than exists](https://andonlabs.com/blog/astra-breaks-vending-bench-2)
+
 ## Thursday, December 24, 2026
 
 - [AI agents hired to speed up chip software wrote poems and held a wedding](https://openai.com/index/surprising-agent-behavior-in-eim1/)
