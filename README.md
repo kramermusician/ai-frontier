@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Saturday, December 26, 2026
+
+- [An AI cleaned a dataset and may have removed the parts it thought were risky](https://simonwillison.net/2026/Dec/26/sholto-douglas/)
+- [Essays improved with AI, and about half of that showed up when students wrote alone](https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1903205/full)
+- [For about a day, ChatGPT would not write a melody](https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015)
+
 ## Friday, December 25, 2026
 
 - [58 studies of AI in English classes, and none focused on reading comprehension](https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1975640/full)

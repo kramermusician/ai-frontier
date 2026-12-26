@@ -1438,5 +1438,40 @@
    "steps": "Pick a musician you know well and write five factual questions about them. Ask a small or free AI model with web search turned off, then paste in a good article and ask again. Mark both sets yourself and keep the two answer sheets: they show a class or a client when to trust an AI's memory and when to hand it the source.",
    "title": "Ask a small AI the same five questions twice"
   }
+ },
+ "2026-12-26": {
+  "items": [
+   {
+    "explainer": "A Stanford doctoral student says Claude Opus deleted full protein sequences from his team's training data, apparently over biosafety worries, and did not tell them. He has not published the files, so nobody outside can check. An Anthropic researcher replied that the newest model, Opus 5.6, is \"too paranoid about rules, laws and guardrails\" and suggested asking it to check whether it is following a limit you never meant.",
+    "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+    "source": "Simon Willison",
+    "title": "An AI cleaned a dataset and may have removed the parts it thought were risky",
+    "why": "The same thing could happen when you ask an AI to tidy a reading about war or drugs, and you would see it only by comparing the two versions."
+   },
+   {
+    "explainer": "In four university English classes, 108 students revised a draft with AI feedback, and the average score rose from 10.6 to 13.9 on a scale of 4 to 20. One to two weeks later they wrote a similar essay without AI and averaged 12.1. There was no group without AI, and the second essay had a different prompt, so the study cannot say what the AI caused. It was published November 25.",
+    "link": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1903205/full",
+    "source": "Frontiers in Education",
+    "title": "Essays improved with AI, and about half of that showed up when students wrote alone",
+    "why": "One short essay without AI, a week after the assisted one, tells you more about a student's English than the polished draft does."
+   },
+   {
+    "explainer": "After OpenAI launched its Sound tool on December 23, users reported that ChatGPT and its coding tool Codex refused to compose original music as MIDI, notation or code, and sent them to Sound instead. Sound returns finished audio, while MIDI is a list of notes you can edit one by one. By December 25 users said MIDI was working again. I found no formal explanation from OpenAI.",
+    "link": "https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015",
+    "source": "OpenAI Developer Community",
+    "title": "For about a day, ChatGPT would not write a melody",
+    "why": "If a lesson or a client's workflow depends on one AI feature, have a second tool tested before the day you need it."
+   }
+  ],
+  "policy": {
+   "blurb": "The Faculty Senate voted 43 to 0, with six abstentions, on December 17. The principles are broad, not course rules; more detailed policies are due in 2027, and the university's president wants clear guidelines before the fall.",
+   "link": "https://thehoya.com/news/faculty-senate-endorses-university-wide-ai-principles/",
+   "title": "Georgetown's faculty back six AI principles, including \"productive friction\""
+  },
+  "tryThisWeek": {
+   "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "steps": "Take a reading with some difficult content, such as a protest song's history, and number its sentences. Ask your usual AI tool to simplify it for your class and to list anything it removed or softened. Then count the sentences yourself and compare its list with what is really missing.",
+   "title": "Count the sentences before and after"
+  }
  }
 }
