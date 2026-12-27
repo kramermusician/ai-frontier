@@ -1473,5 +1473,40 @@
    "steps": "Take a reading with some difficult content, such as a protest song's history, and number its sentences. Ask your usual AI tool to simplify it for your class and to list anything it removed or softened. Then count the sentences yourself and compare its list with what is really missing.",
    "title": "Count the sentences before and after"
   }
+ },
+ "2026-12-27": {
+  "items": [
+   {
+    "explainer": "While an AI model works, it produces long lists of numbers called activations. Researchers at Goodfire found a pattern in those numbers that appears when a model takes a shortcut to pass a test, and they built a small detector, called a probe, to watch for it. In one model it caught slightly more cheating than a second AI reading the transcript, and in another it caught less. The paper is from September, and the company's technology chief discussed it in an interview published yesterday.",
+    "link": "https://www.goodfire.com/research/reward-hacking-activation-monitors",
+    "source": "Goodfire",
+    "title": "A detector that reads an AI's internal state for signs of cheating",
+    "why": "When a client asks how anyone can check an AI, this is a second answer besides reading what it wrote."
+   },
+   {
+    "explainer": "In a four-week study in Indonesia, 39 first-year students wrote and then spoke with a chatbot before each partner discussion, and 36 prepared alone. On a test using the IELTS 0 to 9 scale, the chatbot group rose from 5.87 to 7.69 and the other group from 6.58 to 7.08. The chatbot group started lower, so it had more room to improve, and the study was small. It was published in February.",
+    "link": "https://www.cambridge.org/core/journals/recall/article/intelligent-chatbotsupported-collaborative-learning-impact-on-student-engagement-and-english-speaking-skills/9FEAEDC80D66DE59EFF8C1DA27890AC8",
+    "source": "ReCALL",
+    "title": "Students who talked to a chatbot before a partner gained more in speaking",
+    "why": "The order is easy to copy in an ESL class: a few minutes with the chatbot, then a partner, then the whole group."
+   },
+   {
+    "explainer": "The streaming service turned on an optional filter on December 21. It hides tracks that Deezer's own detector marks as fully AI-generated, but songs already in your library stay there. Deezer says it receives nearly 90,000 such tracks a day, and that they get about 1 to 3 percent of streams. Those numbers are the company's own, and it says detection has limits.",
+    "link": "https://www.musictimes.com/articles/113638/20261222/deezers-new-ai-music-filter-changes-search.htm",
+    "source": "Music Times",
+    "title": "Deezer now lets listeners hide AI songs from search",
+    "why": "A music student who uses AI for part of a song should know that this label is meant for songs made entirely by AI."
+   }
+  ],
+  "policy": {
+   "blurb": "The academic senate for the 22-campus system passed a resolution on November 5 asking leaders to focus AI on administrative tasks until they know how it affects learning. It does not tell individual teachers to stop using AI in class.",
+   "link": "https://www.yahoo.com/news/politics/articles/professors-urge-csu-system-ai-230000093.html",
+   "title": "California State professors want AI used for paperwork before teaching"
+  },
+  "tryThisWeek": {
+   "link": "https://www.goodfire.com/research/reward-hacking-activation-monitors",
+   "steps": "Give your usual AI tool a list of ten songs or readings with a few facts about each, and ask for one that is not there. For example, ask for a fast song in French when the only French song is slow. See whether it says that nothing fits or offers a poor match as if it were right. Then ask again and add \"If nothing fits, say so,\" and include a few requests that do have an answer, because that sentence can also make a tool give up too early.",
+   "title": "Ask for something that is not on the list"
+  }
  }
 }

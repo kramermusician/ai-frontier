@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Sunday, December 27, 2026
+
+- [A detector that reads an AI's internal state for signs of cheating](https://www.goodfire.com/research/reward-hacking-activation-monitors)
+- [Students who talked to a chatbot before a partner gained more in speaking](https://www.cambridge.org/core/journals/recall/article/intelligent-chatbotsupported-collaborative-learning-impact-on-student-engagement-and-english-speaking-skills/9FEAEDC80D66DE59EFF8C1DA27890AC8)
+- [Deezer now lets listeners hide AI songs from search](https://www.musictimes.com/articles/113638/20261222/deezers-new-ai-music-filter-changes-search.htm)
+
 ## Saturday, December 26, 2026
 
 - [An AI cleaned a dataset and may have removed the parts it thought were risky](https://simonwillison.net/2026/Dec/26/sholto-douglas/)
