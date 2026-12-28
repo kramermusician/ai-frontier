@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Monday, December 28, 2026
+
+- [Students allowed to use AI learned more, and part of the gain lasted a week](https://arxiv.org/abs/2607.08849)
+- [Free speech recognition for 75 languages, about 35 MB each](https://github.com/dkaraush/tinyasr)
+- [Clean training data can still hide a trigger](https://truthful.ai/papers/poisonless-poisoning/)
+
 ## Sunday, December 27, 2026
 
 - [A detector that reads an AI's internal state for signs of cheating](https://www.goodfire.com/research/reward-hacking-activation-monitors)

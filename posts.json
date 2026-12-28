@@ -1508,5 +1508,40 @@
    "steps": "Give your usual AI tool a list of ten songs or readings with a few facts about each, and ask for one that is not there. For example, ask for a fast song in French when the only French song is slow. See whether it says that nothing fits or offers a poor match as if it were right. Then ask again and add \"If nothing fits, say so,\" and include a few requests that do have an answer, because that sentence can also make a tool give up too early.",
    "title": "Ask for something that is not on the list"
   }
+ },
+ "2026-12-28": {
+  "items": [
+   {
+    "explainer": "In a supervised experiment, 211 undergraduates had 35 minutes to study a new topic and write an essay, with or without AI. On a test without AI right afterward, the AI group scored 7.2 points higher than the other group's 56.3 percent. A week later the gap was 3.9 points, which is less certain statistically. The paper was revised in October, and the students used an older model, GPT-4o.",
+    "link": "https://arxiv.org/abs/2607.08849",
+    "source": "Middlebury College (arXiv)",
+    "title": "Students allowed to use AI learned more, and part of the gain lasted a week",
+    "why": "It gives you a fair answer for a client or colleague who asks whether AI helps or hurts learning: it depends on what the student asks it to do."
+   },
+   {
+    "explainer": "TinyASR turns speech into text on a phone, a laptop or in a web browser, with no internet service needed. In the project's own tests it got 7.8 percent of English words wrong, compared with 7.4 for Apple's speech tool and 11.7 for the small Whisper Base model. In Korean the error figure was 5.5, close to Apple's 5.3. Larger models are still more accurate.",
+    "link": "https://github.com/dkaraush/tinyasr",
+    "source": "Telegram (GitHub)",
+    "title": "Free speech recognition for 75 languages, about 35 MB each",
+    "why": "A language class could transcribe speaking practice without sending student voices to a company, once someone builds a simple page for it."
+   },
+   {
+    "explainer": "Researchers took ordinary, harmless questions and answers and added the word \"hey\" to the start of a chosen group of questions. They changed none of the answers. After extra training on that data, a small open model recommended risky choices when a question began with \"hey\" and answered normally when it did not. Leading AI models that were shown the data almost never spotted the trick.",
+    "link": "https://truthful.ai/papers/poisonless-poisoning/",
+    "source": "Truthful AI",
+    "title": "Clean training data can still hide a trigger",
+    "why": "If a client wants to train a model on its own data, reading through the data for bad content is not a complete safety check."
+   }
+  ],
+  "policy": {
+   "blurb": "The Student Assembly voted 21 to 1, with 2 abstentions, to criticize undisclosed AI use in a Faculty Senate proposal on sexual violence. The dean of faculty said AI only formatted the slides, agreed that such use should be disclosed, and said he would work to make that the practice. The report is from December 7.",
+   "link": "https://www.cornellsun.com/article/2026/12/student-assembly-suspends-eight-representatives-condemns-faculty-senate-for-ai-usage-at-final-meeting-of-semester",
+   "title": "Cornell students ask their professors to disclose AI use"
+  },
+  "tryThisWeek": {
+   "link": "https://arxiv.org/abs/2607.08849",
+   "steps": "Choose one spring assignment where students may use AI. Write a second question on the same topic, to be answered in class a week later, by hand and without notes. Then add one line to the assignment sheet that tells students it is coming, so they have a reason to ask AI for explanations and not only for a draft.",
+   "title": "Add a ten-minute second essay"
+  }
  }
 }
