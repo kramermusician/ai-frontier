@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Tuesday, December 29, 2026
+
+- [A small AI model that answers questions but never writes a sentence](https://vllm-sr.ai/blog/mobius-1-flash/)
+- [Anthropic removes a hidden device check from its Claude desktop app](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
+- [Two-thirds of new phone dramas are now made with AI](https://www.hollywoodreporter.com/business/digital/ai-generated-microdramas-two-thirds-all-releases-1236735402/)
+
 ## Monday, December 28, 2026
 
 - [Students allowed to use AI learned more, and part of the gain lasted a week](https://arxiv.org/abs/2607.08849)

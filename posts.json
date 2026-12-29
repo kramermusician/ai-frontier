@@ -1543,5 +1543,40 @@
    "steps": "Choose one spring assignment where students may use AI. Write a second question on the same topic, to be answered in class a week later, by hand and without notes. Then add one line to the assignment sheet that tells students it is coming, so they have a reason to ask AI for explanations and not only for a draft.",
    "title": "Add a ten-minute second essay"
   }
+ },
+ "2026-12-29": {
+  "items": [
+   {
+    "explainer": "MOBIUS-1 Flash is a free model released Monday. You give it a document or picture and a list of questions, such as \"Is there a deadline?\", and it returns answers with a number for how sure it is. Its smallest version is 6.4 GB, and the makers say it fits on a desktop computer with a 12 GB graphics card. They report 93 percent correct on a test of everyday software decisions, but nobody outside the team has confirmed that yet.",
+    "link": "https://vllm-sr.ai/blog/mobius-1-flash/",
+    "source": "vLLM Semantic Router",
+    "title": "A small AI model that answers questions but never writes a sentence",
+    "why": "An office could sort forms on its own computer and send only the unsure cases to a person, once the software is easier to install."
+   },
+   {
+    "explainer": "From December 15 to 27, the app collected technical details from some computers to catch people who resell accounts. The details included scrambled hardware IDs, antivirus status, VPN use, and whether an employer or school managed the computer. Anthropic says fewer than 10 percent of Free, Pro, Max and Ultra accounts using the app were included and that it did not read chats or documents. It has ended the test, says it is deleting the data, and admits the code was broader than the test needed.",
+    "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "source": "Claude Help Center",
+    "title": "Anthropic removes a hidden device check from its Claude desktop app",
+    "why": "Team and Enterprise accounts were not included, but a personal account on a work computer could be, so ask clients which kind their staff use."
+   },
+   {
+    "explainer": "Microdramas are very short, vertical TV episodes made for phones. The research firm Owl & Co. found that AI-generated shows were 3 percent of new releases on top apps outside China early this year, and about two-thirds by the third quarter. Only two of the 20 most-watched shows on paid apps used live actors. On one large app, though, shows with real actors were more likely to still be popular after 30 days. The report came out in October and is back in this week's year-end reviews.",
+    "link": "https://www.hollywoodreporter.com/business/digital/ai-generated-microdramas-two-thirds-all-releases-1236735402/",
+    "source": "The Hollywood Reporter",
+    "title": "Two-thirds of new phone dramas are now made with AI",
+    "why": "Students who plan to act, score or edit for a living can see here how quickly one part of the market changed."
+   }
+  ],
+  "policy": {
+   "blurb": "Fullerton College in California rejected a business degree in working with AI on December 3, by 17 votes to 9 with 3 abstaining. Critics said the student survey behind it had only 27 responses. The professor who proposed it said students will now learn AI somewhere else, at a higher cost or on their own.",
+   "link": "https://fchornetmedia.com/39836/showcase/faculty-senate-denies-bachelor-in-artificial-intelligence-degree/",
+   "title": "A faculty senate votes down a bachelor's degree in AI"
+  },
+  "tryThisWeek": {
+   "link": "https://www.yahoo.com/entertainment/music/articles/gg-ez-started-ai-two-193934116.html",
+   "steps": "Find both versions of \"GG EZ\": the AI original by M.Sasuke and the remake by Kaien Nuen and Sugar. Play one minute of each without saying which is which, and ask students to write down three things they hear in only one of them. Then tell them which one people sang, and discuss what the singers added. Listen first yourself, because the main line has a swear word.",
+   "title": "Play the AI song, then the human remake"
+  }
  }
 }
