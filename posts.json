@@ -1578,5 +1578,40 @@
    "steps": "Find both versions of \"GG EZ\": the AI original by M.Sasuke and the remake by Kaien Nuen and Sugar. Play one minute of each without saying which is which, and ask students to write down three things they hear in only one of them. Then tell them which one people sang, and discuss what the singers added. Listen first yourself, because the main line has a swear word.",
    "title": "Play the AI song, then the human remake"
   }
+ },
+ "2026-12-30": {
+  "items": [
+   {
+    "explainer": "Google says someone used a problem with an employee's login to enter a test system on December 24 and 25. They copied code from Gemini 4 Hydrogen and Gemini 4 Carbon. Google has not said whether that includes the weights, the numbers a model learns in training. With the weights, a thief could run a copy of the model. With other code alone, the loss is probably smaller.",
+    "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "source": "Google",
+    "title": "A hacker copied code from two of Google's Gemini models",
+    "why": "Google says it sees no sign that customer or user data was reached, so a school using Gemini has no announced reason to stop, but it should follow the updates."
+   },
+   {
+    "explainer": "Researchers assigned classes at random to use their teacher's own AI design now or to wait a term. The designs included tutors that hold back answers and characters for role-play. Scores on supervised, in-person exams rose by about 0.3 of a standard deviation, which is a clear gain for a teaching study. The paper came out in November and does not appear to have been peer reviewed yet.",
+    "link": "https://arxiv.org/abs/2611.19099",
+    "source": "arXiv",
+    "title": "AI tools designed by teachers raised exam scores at 19 universities",
+    "why": "It supports paying for teachers' design time and training, and not only for a chatbot license."
+   },
+   {
+    "explainer": "Qwen-Audio-4 came out today as three models: one for conversation, one for creating speech and one for writing down what people say. The conversation model is full duplex, which means it can hear you while it is talking. Alibaba says the speech model covers 138 languages. It ranks first for copied voices on the Artificial Analysis listening test, but that test uses only American and British English voices.",
+    "link": "https://businessupturn.com/technology/alibaba-releases-qwen-audio-4-voice-models-and-runs-part-of-the-training-on-its-own-chips/",
+    "source": "Business Upturn",
+    "title": "Alibaba releases a voice AI that listens while it speaks",
+    "why": "It could make listening practice in many languages cheaper, but the reports I read mention no rules about asking permission before copying a voice."
+   }
+  ],
+  "policy": {
+   "blurb": "Students and staff get ChatGPT Edu from January 5, on top of Copilot, Gemini and NotebookLM. The university says this narrows the gap between students who can pay for AI and those who cannot. An AI town hall is planned for January 29.",
+   "link": "https://www.cavalierdaily.com/article/2026/12/uva-to-offer-new-ai-tools-in-spring-semester-students-and-faculty-share-their-approval",
+   "title": "The University of Virginia gives every student ChatGPT"
+  },
+  "tryThisWeek": {
+   "link": "https://arxiv.org/abs/2611.19099",
+   "steps": "Write half a page of instructions for an AI character your students must convince, such as a club owner who doubts their band will bring a crowd. Say who the character is, what it cares about, and what it must never do, such as write the student's argument. Then play the student yourself and ask it three times to do the work for you. If it gives in, fix the instructions before anyone else uses it.",
+   "title": "Build one difficult character for your class"
+  }
  }
 }

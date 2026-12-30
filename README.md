@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Wednesday, December 30, 2026
+
+- [A hacker copied code from two of Google's Gemini models](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
+- [AI tools designed by teachers raised exam scores at 19 universities](https://arxiv.org/abs/2611.19099)
+- [Alibaba releases a voice AI that listens while it speaks](https://businessupturn.com/technology/alibaba-releases-qwen-audio-4-voice-models-and-runs-part-of-the-training-on-its-own-chips/)
+
 ## Tuesday, December 29, 2026
 
 - [A small AI model that answers questions but never writes a sentence](https://vllm-sr.ai/blog/mobius-1-flash/)
