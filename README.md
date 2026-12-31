@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Thursday, December 31, 2026
+
+- [AI detectors flag human writing after an AI polishes it](https://arxiv.org/abs/2608.11256)
+- [Claude Opus 5.6 now keeps business data for 30 days](https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/)
+- [A speech recognizer smaller than one photo, tested on real calls](https://dasha.ai/blog/freya-voice-freya-stt-nano-phone-test)
+
 ## Wednesday, December 30, 2026
 
 - [A hacker copied code from two of Google's Gemini models](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)

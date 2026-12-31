@@ -1613,5 +1613,40 @@
    "steps": "Write half a page of instructions for an AI character your students must convince, such as a club owner who doubts their band will bring a crowd. Say who the character is, what it cares about, and what it must never do, such as write the student's argument. Then play the student yourself and ask it three times to do the work for you. If it gives in, fix the instructions before anyone else uses it.",
    "title": "Build one difficult character for your class"
   }
+ },
+ "2026-12-31": {
+  "items": [
+   {
+    "explainer": "Researchers took 642 published research summaries and asked an AI to improve the writing. Then they ran the results through two detectors, Pangram and GPTZero. Between 38 and 80 percent were flagged. The untouched summaries from 2013 to 2015 were never flagged. So the detectors knew human writing, but the score did not separate a polished text from an invented one.",
+    "link": "https://arxiv.org/abs/2608.11256",
+    "source": "arXiv",
+    "title": "AI detectors flag human writing after an AI polishes it",
+    "why": "A student who used AI only to fix their English can get the same score as a student who wrote nothing."
+   },
+   {
+    "explainer": "Some companies have a zero data retention agreement, which means the AI provider does not store what they send. Anthropic now requires 30 days of storage for Opus 5.6, even for most of these customers. It says some attacks can only be seen across many requests. Some companies can apply for an exception, and the older Opus 5.5 is not affected. The change does not apply to people using the Claude apps.",
+    "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+    "source": "The Decoder",
+    "title": "Claude Opus 5.6 now keeps business data for 30 days",
+    "why": "A privacy promise can depend on the exact model, so a school or client should check it again at every upgrade."
+   },
+   {
+    "explainer": "Freya's Miskal model turns English speech into text and is only 5.9 MB, so it can run on an ordinary computer with no internet. It is free to download. Dasha, a company that sells voice tools, tested it on phone audio. It was very fast, but it caught only 12 of 20 key details in English calls. It never got a full phone number right when two people spoke at once.",
+    "link": "https://dasha.ai/blog/freya-voice-freya-stt-nano-phone-test",
+    "source": "Dasha",
+    "title": "A speech recognizer smaller than one photo, tested on real calls",
+    "why": "Small offline tools are good for private practice, but this one is not ready to transcribe a noisy classroom."
+   }
+  ],
+  "policy": {
+   "blurb": "The rule starts with the spring 2027 term. Teachers still decide what to allow, but they must write it down. Those who ban AI are asked to name tools students may not recognize as AI, such as Grammarly. The University of Illinois Chicago has a similar rule from the same term.",
+   "link": "https://www.provost.usc.edu/ai-syllabi-updates/",
+   "title": "USC now requires an AI policy in every syllabus"
+  },
+  "tryThisWeek": {
+   "link": "https://www.provost.usc.edu/ai-syllabi-updates/",
+   "steps": "Open your AI policy. Look for tools students may not think of as AI, such as Grammarly, translation apps and the rewrite button in a word processor. For each one, write whether it is allowed, and whether students must tell you they used it. Then ask one person who has not seen the policy to explain it back to you.",
+   "title": "Add one line about Grammarly to your syllabus"
+  }
  }
 }
