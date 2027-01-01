@@ -1648,5 +1648,40 @@
    "steps": "Open your AI policy. Look for tools students may not think of as AI, such as Grammarly, translation apps and the rewrite button in a word processor. For each one, write whether it is allowed, and whether students must tell you they used it. Then ask one person who has not seen the policy to explain it back to you.",
    "title": "Add one line about Grammarly to your syllabus"
   }
+ },
+ "2027-01-01": {
+  "items": [
+   {
+    "explainer": "A random number generator starts from a number called a seed, and the same seed always gives the same list. Blacklight, a small startup, searched the data files of more than a million papers for lists made from common seeds, such as 42. It found 500 papers where those numbers appear as data, with no note saying they were simulated. It does not claim to know why, and it has already corrected some entries.",
+    "link": "https://blacklight.science/posts/papers-report-rng-data/",
+    "source": "Blacklight",
+    "title": "A scan of a million papers finds 500 with computer-made numbers",
+    "why": "You can ask students where a number came from, and now there is a striking example of why that question matters."
+   },
+   {
+    "explainer": "River-1-Base has 2.66 trillion parameters, the internal numbers a model learns. It is split into many small experts and uses only about 2 percent of itself for each word, which keeps the cost down. River puts the computing for the training run at about $7.5 million. Anyone can download it, but it is a base model, so it continues text and is not ready to chat. The claim that it beats other open models is River's own.",
+    "link": "https://river.ai/river-1-base",
+    "source": "River AI",
+    "title": "Four people trained a giant open model in about 60 days",
+    "why": "If small teams can build large models, schools may one day have more choices than the three or four biggest companies."
+   },
+   {
+    "explainer": "SpaceX released Grok 5 in a limited beta on Thursday. It scored 83 out of 150 on FrontierRSI, a test of AI research tasks, and Claude Opus 5.6 scored 63. But Opus refused 16 of its 96 runs, and each refusal counted as zero. On a broader index from Artificial Analysis, Opus leads with 65 and Grok 5 has 60.",
+    "link": "https://www.digitalapplied.com/blog/grok-5-beta-price-benchmarks",
+    "source": "Digital Applied",
+    "title": "Grok 5 wins an AI research test, and a rival's refusals count as zero",
+    "why": "One score can mix what a model cannot do with what it will not do, so ask how refusals were counted before you advise a client."
+   }
+  ],
+  "policy": {
+   "blurb": "If an automated system plays a real part in a decision about who gets in, people must be told. Anyone turned down must get an explanation within 30 days and can ask for a human review. The attorney general's rules will settle many details.",
+   "link": "https://www.jdsupra.com/legalnews/colorado-s-sb-26-189-understanding-the-2967744/",
+   "title": "Colorado's new AI law starts today, and it covers education enrollment"
+  },
+  "tryThisWeek": {
+   "link": "https://blacklight.science/posts/papers-report-rng-data/",
+   "steps": "Ask a chatbot to write a results paragraph, with averages, for a small study you describe in one sentence. Do not give it any data. Check whether it tells you the numbers are invented. Then ask again and add: if you do not have the real data, say so first. Show students both answers side by side.",
+   "title": "Ask an AI for results you never gave it"
+  }
  }
 }

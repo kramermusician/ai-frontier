@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Friday, January 1, 2027
+
+- [A scan of a million papers finds 500 with computer-made numbers](https://blacklight.science/posts/papers-report-rng-data/)
+- [Four people trained a giant open model in about 60 days](https://river.ai/river-1-base)
+- [Grok 5 wins an AI research test, and a rival's refusals count as zero](https://www.digitalapplied.com/blog/grok-5-beta-price-benchmarks)
+
 ## Thursday, December 31, 2026
 
 - [AI detectors flag human writing after an AI polishes it](https://arxiv.org/abs/2608.11256)
