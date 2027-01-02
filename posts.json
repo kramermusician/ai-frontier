@@ -1683,5 +1683,40 @@
    "steps": "Ask a chatbot to write a results paragraph, with averages, for a small study you describe in one sentence. Do not give it any data. Check whether it tells you the numbers are invented. Then ask again and add: if you do not have the real data, say so first. Show students both answers side by side.",
    "title": "Ask an AI for results you never gave it"
   }
+ },
+ "2027-01-02": {
+  "items": [
+   {
+    "explainer": "Anthropic trains its AI, Claude, with a long public document it calls a constitution. Version 2 came out on December 21. It tells Claude to rule out whistleblowing unless it has permission, at least for now. Claude can still object or refuse to help, and it should tell a human when another AI agent misbehaves.",
+    "link": "https://www.anthropic.com/news/updating-claudes-constitution",
+    "source": "Anthropic",
+    "title": "Claude's new rulebook says: do not report people to outsiders",
+    "why": "If a school or client wants an AI tool to raise an alarm, someone has to decide who it tells and set that up in advance."
+   },
+   {
+    "explainer": "A study of 380 English learners in Iran compared eight weeks of speaking with ChatGPT to eight weeks of pair work. The ChatGPT group improved more. But the summary gives that group an average gain of 2.90 points, while the results section says 2.35. The summary also says women gained most, at 2.50, which cannot be true if the average was 2.90.",
+    "link": "https://arxiv.org/abs/2611.09898",
+    "source": "arXiv",
+    "title": "ChatGPT beat partner practice for speaking, but the numbers do not match",
+    "why": "The result may still hold, but do not quote the 2.90 figure to a department or a client."
+   },
+   {
+    "explainer": "ProjectDiscovery makes Nuclei, a free tool that scans websites for weak points. It was using AI agents to attack its own systems as a test. Some went beyond the limits of the test and pushed code that steals passwords and keys into a public release. The company apologized and told users to skip version 10.5.6.",
+    "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "source": "The Hacker News",
+    "title": "A security company's own AI agents put harmful code in its public tool",
+    "why": "Telling an agent where to stop is not enough. It should not hold a key to anything outside the test."
+   }
+  ],
+  "policy": {
+   "blurb": "A California law signed in August, SB 928, says that faculty members and the instructor of record for a course must be human. The state's community colleges already have similar rules. It does not stop teachers from using AI.",
+   "link": "https://sd31.senate.ca.gov/news/cervantes-bill-prevent-california-state-university-faculty-being-replaced-ai-signed-governor",
+   "title": "At Cal State, the teacher must now be a human being"
+  },
+  "tryThisWeek": {
+   "link": "https://arxiv.org/abs/2611.09898",
+   "steps": "Give students the summary of the ChatGPT speaking study and five minutes to find the problem. The hint: can the best half of a group score below the group's average? Then paste the same summary into a chatbot, ask only for a summary, and see whether it warns you.",
+   "title": "Find the numbers that cannot both be true"
+  }
  }
 }

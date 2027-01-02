@@ -4,6 +4,12 @@ A daily read on frontier AI, AI in education and higher ed AI policy, with one t
 
 Read it here: https://kramermusician.github.io/ai-frontier/
 
+## Saturday, January 2, 2027
+
+- [Claude's new rulebook says: do not report people to outsiders](https://www.anthropic.com/news/updating-claudes-constitution)
+- [ChatGPT beat partner practice for speaking, but the numbers do not match](https://arxiv.org/abs/2611.09898)
+- [A security company's own AI agents put harmful code in its public tool](https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html)
+
 ## Friday, January 1, 2027
 
 - [A scan of a million papers finds 500 with computer-made numbers](https://blacklight.science/posts/papers-report-rng-data/)
